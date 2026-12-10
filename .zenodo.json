@@ -1,0 +1,24 @@
+{
+  "title": "Systematic Closure and Exact Boundary Atlas of the Four Surviving Loopholes to the Vacuum-Energy and Horizon Dual No-Go Theorem",
+  "upload_type": "software",
+  "description": "AI-generated research artifact (heuristic guidance and curation: Josh Roberts; zero human authorship of mathematical derivations, Lean 4.36.0 proofs, Python verification scripts, or manuscript prose; not yet human peer-reviewed). Companion closure and exact surviving-boundary atlas for all four loophole classes left open by DOI-66 (10.5281/zenodo.25069395): (1) global Kaloper-Padilla and local 4-form sequestering, (2) super-unitary all-integer p >= 2 Lee-Wick / fakeon degravitation, (3A) time-dependent scalar self-tuning (Fab Four, DHOST Type Ia, Well-Tempered Cosmology), (3B) Bousso-Polchinski discrete flux landscapes with Denef-Douglas complexity and CDL stability, and (4) multi-particle and QEC-entangled Fock-space Cohen-Kaplan-Nelson bounds. Includes a journal-ready manuscript (paper/main.pdf), six standalone Python/SymPy/SciPy/mpmath verification suites, and two zero-Mathlib Lean 4.36.0 formal proof archives (M7_Surviving_Doors.lean, 843 LOC, 20/20 theorems; QG_Loopholes_2_3_Closure.lean, 776 LOC, 16/16 theorems; 0 sorry, 0 warnings). Code and Lean proofs are licensed Apache-2.0; manuscript and audit prose are CC-BY-4.0.",
+  "creators": [
+    {
+      "name": "Autonomous AI Research Agents (Heuristic Guidance & Curation: Josh Roberts)"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "cosmological constant problem",
+    "vacuum energy sequestering",
+    "fakeon gravity",
+    "lee-wick gravity",
+    "fab four self-tuning",
+    "dhost gravity",
+    "well-tempered cosmology",
+    "bousso-polchinski flux landscape",
+    "cohen-kaplan-nelson bound",
+    "lean 4 formal verification"
+  ],
+  "notes": "Provenance: All derivations, Lean 4.36.0 proofs, Python scripts, and prose were generated autonomously by AI research agents guided strictly by human-supplied reasoning and verification heuristics (Josh Roberts). Companion to DOI-66 (10.5281/zenodo.25069395). Dual license: Apache-2.0 (code/Lean) and CC-BY-4.0 (manuscript/prose)."
+}

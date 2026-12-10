@@ -1,0 +1,30 @@
+# Lean build artifacts
+.lake/
+*.olean
+*.ilean
+*.trace
+
+# LaTeX build intermediates
+*.aux
+*.log
+*.bbl
+*.blg
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# OS / editor junk
+.DS_Store
+*.swp
+*.sublime-workspace
+*.sublime-project
+.env
+.env.*

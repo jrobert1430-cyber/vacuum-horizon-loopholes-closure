@@ -1,0 +1,110 @@
+{
+  "item_id": "DOI-69",
+  "companion_id": "DOI-66",
+  "companion_doi": "10.5281/zenodo.25069395",
+  "repo": "vacuum-horizon-loopholes-closure",
+  "verified_utc": "2026-12-10T20:45:00Z",
+  "status": "CERTIFIED",
+  "blind_critic_signoff": "audit/CRITIC_M7_SIGNOFF.md (0 P0, 0 P1) + Alpoge B.6 Gate 3 audit on Loopholes 2 & 3",
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "version": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+    "mathlib_dependencies": 0,
+    "archives": [
+      {
+        "file": "M7_Surviving_Doors.lean",
+        "scope": "Loophole 1 (Global KP & Local 4-Form Sequestering) + Loophole 4 (Multi-Particle & QEC-Entangled Fock-Space CKN)",
+        "sha256": "a0b977f309903c124a58b03af0fed6d8658f7e79f86ce07eb0743846fbca4d09",
+        "loc": 843,
+        "exit_code": 0,
+        "sorry_count": 0,
+        "warning_count": 0,
+        "theorem_count": 20,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "file": "QG_Loopholes_2_3_Closure.lean",
+        "scope": "Loophole 2 (All-p >= 2 Super-Unitary Fakeon / Lee-Wick) + Loophole 3A (Fab Four, DHOST, Well-Tempered) + Loophole 3B (Bousso-Polchinski Flux Landscape)",
+        "sha256": "ab1834e354c0179b73686c967417167a6d3644875e7dd2545c9ca3caff8450e3",
+        "loc": 776,
+        "exit_code": 0,
+        "sorry_count": 0,
+        "warning_count": 0,
+        "theorem_count": 16,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  "python_verifiers": [
+    {
+      "script": "verify/shard_a_sequestering.py",
+      "script_sha256": "a821bc86a8bf42f6c4cb0673d253e5a76ff485c04ead2f1d3e386a95fdb9929c",
+      "output": "verify/shard_a_sequestering_results.json",
+      "output_sha256": "b4c971ec87ef7b1f23b31321089e06ea5fac52eec7ff019779ab2b3d2f162f57",
+      "exit_code": 0,
+      "all_controls_passed": true,
+      "controls": "Global KP EdS/LCDM+rad quadratures (rel_err <= 1.60e-51), mu^4 cancellation (<= 3.70e-51), nonlinear see-saw matching (<= 2.32e-51)"
+    },
+    {
+      "script": "verify/shard_b_multiparticle_ckn.py",
+      "script_sha256": "a53c95f91e87fdc34cdedf2373853de4b85d9c0ce76fe022b45391c0f2c69c1a",
+      "output": "verify/shard_b_multiparticle_ckn_results.json",
+      "output_sha256": "a1b1cf3dda3fc487fb37ead54f678bf2769d80c44c35eaa16388119112a0392b",
+      "exit_code": 0,
+      "all_controls_passed": true,
+      "controls": "B1 Fock N>=2 invariance (0.0), B2 Schwinger (0.0) + Blum (1.33e-30) + 4,000-bin HiGHS LP (2.90e-5), B3 2-loop VP (1.49e-29), B4 AME5/rho_par6 QEC lock"
+    },
+    {
+      "script": "verify/probe_p2_fakeon.py",
+      "script_sha256": "9957764c9284443d50182234a0240da6b5e53bd747ad7615481826c5f5aaf566",
+      "output": "verify/wave4_p2_fakeon_results.json",
+      "output_sha256": "4ebc6a1a937597ab0ca80f0e1903f4471f688a7fc970fd10572cb4677ea12221",
+      "exit_code": 0,
+      "all_controls_passed": true,
+      "controls": "Direct 3D Fourier vs closed-form V_2/V_N PASS (max_err = 1.874e-16), exact radial derivative & Taylor (< 1e-30 / < 1e-14)"
+    },
+    {
+      "script": "verify/shard_2_all_p_fakeon.py",
+      "script_sha256": "9f7dcb0f24b15fca46ac62b3d926958f30bbac33cd82313b2aa4146acc74b74b",
+      "output": "verify/shard_2_all_p_fakeon_results.json",
+      "output_sha256": "7a725188fdb6e964687ed06b257ed99f64a49518151234bc216450224ec54f96",
+      "exit_code": 0,
+      "all_controls_passed": true,
+      "controls": "5/5 PASS (Fourier vs residue 2.08e-16, mpmath deriv 3.21e-101, Taylor 3.57e-15, M6 p=2 exact, p=1000 O(1/p^2) convergence 25.00x)"
+    },
+    {
+      "script": "verify/shard_3a_selftuning.py",
+      "script_sha256": "c645c74200272bdfd2e1aef2f7eefc41db821505b255e886477c82ed3cb90f28",
+      "output": "verify/shard_3a_selftuning_results.json",
+      "output_sha256": "1d5d3c8394af59566d9d37f6ec3f6f331d20e95a73b755f332774525a2d61799",
+      "exit_code": 0,
+      "all_controls_passed": true,
+      "controls": "6/6 PASS (SymPy Bianchi/DHOST/WT residuals 0, dS 10^10 invariance err 0.0, GR convergence 2.29e-14, Hamiltonian constraint <= 2.13e-11)"
+    },
+    {
+      "script": "verify/shard_3b_flux_landscape.py",
+      "script_sha256": "0e661df81bdba80bbd5ff594e05c2736fec1bfc843e15f75a1cc6df38eceeba1",
+      "output": "verify/shard_3b_flux_landscape_results.json",
+      "output_sha256": "b4b6095a2fb52e017104895ee9755c576ecb6609e357b840d12dcd0753e27d6a",
+      "exit_code": 0,
+      "all_controls_passed": true,
+      "controls": "3/3 PASS (J=2,3,4 discrete lattice vs continuous ratio 0.9991-1.0030, J=12 MITM slope 0.500000, curved CDL dS->Mink 7.78e-48 & Mink->AdS 4.10e-48)"
+    }
+  ],
+  "manuscript": {
+    "tex": "paper/main.tex",
+    "bib": "paper/references.bib",
+    "pdf": "paper/main.pdf",
+    "pdf_sha256": "b963776d29fe7f12d46c3b4e1f01329f48ba461f571b81ce9a2fe9165d6659f3",
+    "pdf_pages": 14,
+    "pdf_bytes": 648253
+  }
+}

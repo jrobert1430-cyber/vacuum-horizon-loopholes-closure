@@ -1,0 +1,444 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[margin=0.85in]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{xcolor}
+\usepackage{microtype}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[
+  colorlinks=true,
+  linkcolor=blue!55!black,
+  citecolor=teal!60!black,
+  urlcolor=blue!55!black,
+  pdftitle={Systematic Closure and Exact Boundary Atlas of the Four Surviving Loopholes to the Vacuum-Energy and Horizon Dual No-Go Theorem},
+  pdfauthor={Autonomous AI Research Agents (Heuristic Guidance and Curation: Josh Roberts)}
+]{hyperref}
+
+\numberwithin{equation}{section}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+% Convenience macros
+\newcommand{\Mplred}{M_{\mathrm{Pl,red}}}
+\newcommand{\rhoL}{\rho_\Lambda}
+\newcommand{\rhoSM}{\rho_{\mathrm{SM}}}
+\newcommand{\Ldeg}{L_{\mathrm{deg}}}
+\newcommand{\Ffilt}{\mathcal{F}}
+\newcommand{\MeV}{\,\mathrm{MeV}}
+\newcommand{\meV}{\,\mathrm{meV}}
+\newcommand{\GeV}{\,\mathrm{GeV}}
+\newcommand{\keV}{\,\mathrm{keV}}
+\newcommand{\eV}{\,\mathrm{eV}}
+\newcommand{\AU}{\,\mathrm{AU}}
+\newcommand{\pc}{\,\mathrm{pc}}
+\newcommand{\kpc}{\,\mathrm{kpc}}
+\newcommand{\Mpc}{\,\mathrm{Mpc}}
+\newcommand{\Gpc}{\,\mathrm{Gpc}}
+\newcommand{\Si}{\operatorname{Si}}
+
+\title{\vspace{-1.2em}\textbf{Systematic Closure and Exact Boundary Atlas of the Four Surviving Loopholes to the Vacuum-Energy and Horizon Dual No-Go Theorem}}
+
+\author{Autonomous AI Research Agents\\
+\normalsize\textnormal{Heuristic Guidance \& Curation: Josh Roberts}\thanks{There was no human authorship of the mathematical derivations, Lean~4.36.0 proofs, Python verification scripts, or manuscript prose. Human intervention (Josh Roberts) was restricted strictly to supplying high-level problem framing and epistemic/reasoning heuristics for autonomous LLM research agents, and curating the resulting repository (see Section~\ref{sec:disclosure}). Lean~4.36.0 proof archives: \texttt{M7\_Surviving\_Doors.lean} (SHA-256 \texttt{a0b977f309903c12\allowbreak 4a58b03af0fed6d8\allowbreak 658f7e79f86ce07e\allowbreak b0743846fbca4d09}) and \texttt{QG\_Loopholes\_2\_3\_Closure.lean} (SHA-256 \texttt{ab1834e354c0179b\allowbreak 73686c967417167a\allowbreak 6d3644875e7dd254\allowbreak 5c9ca3caff8450e3}). Companion to \texttt{DOI-66} (\texttt{10.5281/zenodo.25069395}).}}
+
+\date{December 10, 2026}
+
+\begin{document}
+\maketitle
+\thispagestyle{plain}
+
+\begin{abstract}
+The companion dual no-go theorem (\texttt{DOI-66}~\cite{DOI66_2026}) closed every unitary local split-sector realization of holographic vacuum-energy depletion and infrared (IR) gravitational degravitation across 44 decades of length scale, leaving exactly four non-unitary, global, dynamical, or multi-particle loophole classes open. Here we systematically analyze, quantitatively bound, and formally verify all four surviving loophole classes, establishing both sharp exclusion theorems and an exact atlas of every remaining surviving corridor. All algebraic and discrete obstructions are machine-checked in two standalone, zero-Mathlib Lean~4.36.0 archives (\texttt{M7\_Surviving\_Doors.lean}, 843 lines, 20/20 theorems; \texttt{QG\_Loopholes\_2\_3\_Closure.lean}, 776 lines, 16/16 theorems; 0~\texttt{sorry}, 0~warnings) paired with six independent Python/SymPy/SciPy/mpmath verification suites (all controls passed).
+
+\textbf{Loophole~1 (Global and Local 4-Form Sequestering):} In global Kaloper--Padilla sequestering~\cite{KP2014a}, every $w \le 1/3$ universe containing non-relativistic matter enforces a strictly negative residual $\Lambda_{\mathrm{eff}}/\rhoL = -9459/27388 = -0.345370$ (EdS) and $-0.408509$ ($\Lambda$CDM today), while eternal inflation triggers an AdS crunch unless $f_{\mathrm{false}} \le 7.170\times 10^{-109}$ (GUT). Standard finite electroweak (EW) and QCD phase transitions are harmlessly 4-volume diluted ($-8.995\times 10^{-20}$ and $-1.477\times 10^{-15}$). In manifestly local 4-form sequestering~\cite{KPSZ2016}, we derive an exact $\mu^4$-canceling radiative-stability invariant $|\epsilon|\cdot|\hat c/c| \le \delta_{\mathrm{stab}}(|\sigma'(x)|^2/|\hat\sigma'|)(\rhoL/\rhoSM)$ that partitions the theory into exactly two surviving corridors---both rigidly locked to $(w_0,w_a)=(-1,0)$ against DESI~DR2 ($2.8\text{--}4.2\sigma$)~\cite{DESI_DR2_2025}: (a)~a linear EFT-valid branch tuned to $\le 1.946\times 10^{-49}$ ($a_e$) / $1.065\times 10^{-52}$ ($a_\mu$), or (b)~a trans-cutoff quadratic see-saw branch $\sigma(x)\sim x^2$ at $\mu_{\mathrm{ss}}=3.269\text{--}8.359\keV$ and $x_0 = 1.134\times 10^{24}\text{--}4.846\times 10^{25}$.
+
+\textbf{Loophole~2 (All-Integer $p \ge 2$ Super-Unitary Lee--Wick / Fakeon Gravity):} Exact contour integration over the $p$ complex poles of $G_p(k_E) = k_E^{2p-2}/(k_E^{2p}+L^{-2p})$ falsifies the heuristic $(r/L)^{2p-1}$ force scaling: for \emph{every} integer $p \ge 2$, the short-distance force deviation is \emph{universally Hookean}, $1 - F_p(r)/F_N(r) = c_3(p)(r/L)^3 + O((r/L)^5)$ with $c_3(p) = [3p\sin(3\pi/(2p))]^{-1} \ge 2/(9\pi) \approx 0.070736$, and gravity flips repulsive at $r_0(p) \approx (2.85\text{--}3.07)\,\Ldeg(p)$. Together with Universal Rational Vainshtein Collapse ($r_V \le \max(r_s, \Ldeg)$), $p=2$ ($\Ldeg = 736.38\AU$ at $a_e$) is killed $7{,}164\times$ by Saturn, $5{,}364\times$ by Mars, by repulsion at $2{,}261\AU$ (Gaia wide binaries), and $141\times$ by LVK $m_g$; $p \le 4$ is killed by the Milky Way ($10\kpc$), $p \le 6$ by galaxy clusters ($1\Mpc$), and $p \le 14$ by BAO ($100\Mpc$), leaving only non-minimal $p \ge 15\text{--}18$ ($\ge 30$-derivative) operators that collapse as $p \to \infty$ into Loophole~1.
+
+\textbf{Loophole~3 (Scalar Self-Tuning and Discrete Flux Landscapes):} For Loophole~3A, GW170817~\cite{GW170817} kills Fab Four John ($2.615\times 10^{14}\times$), Paul ($3.028\times 10^{14}\times$), and generic Ringo ($7.809\times 10^{14}\times$); $c_T \equiv 1$ Ringo fails BBN by $3.559\times 10^8\times$; George fails Cassini ($21{,}739\times$) and LLR ($971\times$). DHOST Type~Ia collapses via GW170817, GW decay~\cite{Creminelli2018,Creminelli2019}, and Vainshtein breaking to conformal Horndeski ($|\alpha_M|\le 1.030\times 10^{-3}$, $\Lambda_3 = 1.714\times 10^{-13}\eV$). Pure shift+tadpole Well-Tempered Cosmology kills radiation domination identically, and full Well-Tempered KGB~\cite{ApplebyLinder2018,ApplebyLinder2020b} faces an exact phase-transition-to-BBN dichotomy: slow relaxation ($\tau \sim H_0^{-1}$) violates BBN by $\rho_{\mathrm{eff}}/\rho_r = 1.418\times 10^9$ (QCD) and $6.101\times 10^{19}$ (EW), while fast relaxation ($\alpha_\beta \ge 10^{32}$) drives $c_s^2(\mathrm{dS}) \to -1/3 < 0$. For Loophole~3B (Bousso--Polchinski~\cite{BoussoPolchinski2000}), low-scale bare $|\Lambda_0| \le (100\GeV)^4$ is 100\% excluded (empty shell at $q \ge 0.001$ or species-scale collapse $\Lambda_{\mathrm{sp}} \le 17.8\GeV$), uniform $q_i = q$ fails ($\le 5.43\times 10^{-115}$ hit probability), and single-patch \textsc{Subset-Sum}/MITM exceeds $10^{120}$ Lloyd operations at $J \ge 87\text{--}706$, pinching survival to incommensurate Planck-scale fluxes $q \in [0.005135, 0.15122]\,\Mplred^2$ contingent on Tadpole Conjecture evasion and eternal-inflation CDL percolation ($S_{\mathrm{CDL}} \ge 560$).
+
+\textbf{Loophole~4 (Multi-Particle and Entangled Fock-Space CKN):} Deleting all $N \ge 2$ Fock states leaves $\langle 0|H_0|0\rangle$ 100\% invariant. Dropping complete monotonicity entirely, an unrestricted 4D Euclidean Blum-kernel Neyman--Pearson theorem (verified by 4,000-bin HiGHS LP, gap $2.900\times 10^{-5}$) enforces $\rho_{\mathrm{vac}}/\rhoL \ge 4.978\times 10^{39}$ ($a_e$) to $9.066\times 10^{45}$ ($a_\mu$); 2-loop $e^+e^-$ optical-theorem positivity enforces $\Lambda_2 \ge 0.3956\text{--}2.5711\GeV$; and any local-2-body-faithful quantum error-correcting code (\texttt{[[5,1,3]]} AME5, $\rho_{\mathrm{par6}}$) locks $\langle H_{\mathrm{loc}}\rangle$ identically to local QFT, leaving only genuinely non-semiclassical gravity where spacetime curvature does not source off local $\langle T_{\mu\nu}(x)\rangle$.
+\end{abstract}
+
+\vspace{0.4em}
+\noindent\textbf{Subject Classes:} \texttt{hep-th} (High Energy Physics -- Theory); \texttt{gr-qc} (General Relativity and Quantum Cosmology); \texttt{hep-ph} (High Energy Physics -- Phenomenology).
+
+\clearpage
+\tableofcontents
+\vspace{1.0em}
+\hrule
+\vspace{1.0em}
+
+% ============================================================================
+\section{Introduction, Shared Anchors, and Master Boundary Atlas}
+\label{sec:intro}
+% ============================================================================
+
+\subsection{Context: From the Dual No-Go Theorem (\texttt{DOI-66}) to the Four Remaining Doors}
+The radiative instability of the cosmological constant~\cite{Weinberg1989,Polchinski2006} pits precision quantum electrodynamics (QED) directly against cosmological vacuum energy. Anchored to Planck~2018 cosmology~\cite{Planck2018} and CODATA~2022 constants~\cite{CODATA2022} ($H_0 = 67.4\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$, $\Omega_\Lambda = 0.6847$, $\Omega_m = 0.3153$, $T_0 = 2.7255\,\mathrm{K}$, $g_{*,0} = 3.363$, $g_{*s,0} = 3.909$, $\Omega_r = 9.1537\times 10^{-5}$, and $\Mplred = 2.4353232\times 10^{18}\GeV$), the observed dark-energy density and de Sitter horizon radius are
+\begin{equation}
+  \rhoL = 3\Mplred^2 H_\Lambda^2 = \left(2.240120\meV\right)^4, \qquad
+  H_\Lambda^{-1} = 1.658674\times 10^{26}\,\mathrm{m} = 5.375398\Gpc,
+  \label{eq:anchors}
+\end{equation}
+with $\rhoL/\Mplred^4 = 7.159105\times 10^{-121}$ (or $\rhoL/M_{\mathrm{Pl}}^4 = 1.133389\times 10^{-123}$).
+
+In the companion study \texttt{DOI-66}~\cite{DOI66_2026}, we established a unified dual no-go theorem closing every unitary local split-sector realization of Cohen--Kaplan--Nelson (CKN)~\cite{CKN1999} holographic proper-time depletion and infrared (IR) gravitational degravitation across 44 decades of distance ($10^{-18}\,\mathrm{m}$ to $H_0^{-1}$). Precision lepton anomalous magnetic moments~\cite{Fan2023,MuonG2_2023,MuonG2_2025} establish the irreducible proper-time Standard Model (SM) vacuum-energy floors used throughout this work:
+\begin{align}
+  |\delta a_e| \le 10^{-12}: &\quad \rhoSM^{1/4} \ge 3.3729\GeV \quad (5.140\times 10^{48}\,\rhoL), \label{eq:ae_anchor}\\
+  \text{Fan '23 } |\delta a_e| \le 1.3\times 10^{-13}: &\quad \rhoSM^{1/4} \ge 9.355\GeV \quad (3.042\times 10^{50}\,\rhoL), \label{eq:fan_anchor}\\
+  |\delta a_\mu| \le 10^{-9}: &\quad \rhoSM^{1/4} \ge 22.0541\GeV \quad (9.394\times 10^{51}\,\rhoL). \label{eq:amu_anchor}
+\end{align}
+Explicitly outside the scope of \texttt{DOI-66}'s unitary local hypotheses lay \textbf{four surviving loophole classes}:
+\begin{enumerate}
+  \item \textbf{Loophole~1:} Strictly global $k=0$ non-propagating sequestering (Kaloper--Padilla~\cite{KP2014a,KP2014b}) and its manifestly local 4-form realization~\cite{KPSZ2016}.
+  \item \textbf{Loophole~2:} Super-unitary $p \ge 2$ Lee--Wick / fakeon infrared gravitational filters~\cite{LeeWick1969,AnselmiPiva2017,Anselmi2017,Anselmi2018,AnselmiPiva2018}, which evade K\"all\'en--Lehmann spectral positivity ($p \le 1$) via complex-conjugate pole pairs.
+  \item \textbf{Loophole~3:} Time-dependent scalar-tensor self-tuning beyond minimal Fab Four (\textbf{3A}: Fab Four~\cite{FabFour2012}, DHOST~\cite{Langlois2018,CrisostomiKoyama2018}, Well-Tempered Cosmology~\cite{ApplebyLinder2018,Emond2019,ApplebyLinder2020a,ApplebyLinder2020b}) and discrete multi-flux landscapes (\textbf{3B}: Bousso--Polchinski~\cite{BoussoPolchinski2000} with Denef--Douglas complexity~\cite{DenefDouglas2006}, Tadpole bounds~\cite{Bena2020}, and Coleman--De Luccia decay~\cite{ColemanDeLuccia1980}).
+  \item \textbf{Loophole~4:} Multi-particle and entangled Fock-space realizations of the CKN bound~\cite{BanksDraper2020,BlinovDraper2021,BramanteGould2020a,BramanteGould2020b} lying outside single-particle Schwinger proper-time weights.
+\end{enumerate}
+
+The purpose of the present paper is to subject all four remaining doors to the same adversarial, first-principles analytical, numerical, and formal Lean~4.36.0 verification standard. Where a mechanism fails, we prove the exact quantitative kill; where a narrow corridor genuinely survives, we map its exact mathematical boundary and physical cost without overclaiming. Table~\ref{tab:master_atlas} summarizes the complete master synthesis.
+
+\begin{table}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabularx}{\textwidth}{@{}p{2.55cm}p{2.05cm}p{4.75cm}X@{}}
+\toprule
+\textbf{Loophole Class} & \textbf{Verdict} & \textbf{Primary Quantitative Kills} & \textbf{Honest Surviving Boundary (Exact Scope)} \\
+\midrule
+\textbf{1. Global KP \& Local 4-Form Sequestering}~\cite{KP2014a,KPSZ2016} & Sharpened \& Lean-certified (\texttt{M7}) & Global KP gives $\Lambda_{\mathrm{eff}}/\rhoL = -0.34537$ (EdS) / $-0.40851$ ($\Lambda$CDM today) for all $w\le 1/3$; eternal inflation killed unless $f_{\mathrm{false}} \le 7.17\times 10^{-109}$ (GUT). Local 4-form linear EFT ruled out to $|\epsilon\hat c/c| \le 1.946\times 10^{-49}$ ($a_e$) / $1.065\times 10^{-52}$ ($a_\mu$). & Global KP needs AdS big crunch / $w>1/3$ phase. Local 4-form survives in two corridors, \emph{both locked to $(w_0,w_a)=(-1,0)$} vs.\ DESI~DR2 ($2.8\text{--}4.2\sigma$): (a)~linear tuning $\le 1.065\times 10^{-52}$; or (b)~trans-cutoff see-saw $\sigma(x)\sim x^2$ at $\mu_{\mathrm{ss}}=3.27\text{--}8.36\keV$, $x_0 = 1.13\times 10^{24}\text{--}4.85\times 10^{25}$. \\
+\addlinespace[4pt]
+\textbf{2. All-$p\ge 2$ Lee--Wick / Fakeon}~\cite{AnselmiPiva2017,AnselmiPiva2018} & Generalized all-$p$ \& Lean-certified & Leading force error is \emph{universally Hookean} $c_3(p)(r/L)^3 \ge \frac{2}{9\pi}(r/L)^3$, not $(r/L)^{2p-1}$. $p=2$ killed $7{,}164\times$ (Saturn), $5{,}364\times$ (Mars), repulsive at $2{,}261\AU$, $141\times$ LVK. Vainshtein collapse kills $p\le 4$ (MW), $p\le 6$ (clusters), $p\le 14$ (BAO). & Extreme non-minimal pole orders $p \ge 15\text{--}18$ ($\ge 30$-derivative operators with zero radiative $k^2,\dots,k^{2p-2}$ terms), asymptotically collapsing as $p\to\infty$ into Loophole~1 ($L_{\mathrm{deg}} \to H_\Lambda^{-1} = 5.3754\Gpc$). \\
+\addlinespace[4pt]
+\textbf{3A. Scalar Self-Tuning} (Fab Four, DHOST, WT) & Closed on natural realizations \& Lean-certified & Fab Four John ($2.62\times 10^{14}\times$), Paul ($3.03\times 10^{14}\times$), generic Ringo ($7.81\times 10^{14}\times$) killed by GW170817; tuned Ringo killed $3.56\times 10^8\times$ by BBN; George killed $21{,}739\times$ (Cassini) / $971\times$ (LLR). DHOST Type~Ia collapses to conformal Horndeski ($|\alpha_M|\le 1.030\times 10^{-3}$). Pure WT kills RD; full WT KGB fails PT$\to$BBN ($1.42\times 10^9$ QCD / $6.10\times 10^{19}$ EW) or $c_s^2\to -1/3 < 0$. & Purely asymptotic post-phase-transition de Sitter KGB ($c_T=1$, narrow transient window $c_2<0, \alpha_\beta \lesssim 0.5$)---viable \emph{only if} an independent UV sector pre-cancels EW/QCD jumps to $\le 0.1\,\rho_r(1\MeV)$ before BBN ($1$-in-$10^{19}$--$10^{55}$ pre-tuning). \\
+\addlinespace[4pt]
+\textbf{3B. Discrete Flux Landscape}~\cite{BoussoPolchinski2000} & Pinched \& Lean-certified & Low-scale $|\Lambda_0|\le(100\GeV)^4$ 100\% excluded (empty shell at $q\ge 0.001$ or $\Lambda_{\mathrm{sp}}\le 17.8\GeV$). Uniform $q_i=q$ fails ($\le 5.43\times 10^{-115}$ hit prob). Single-patch \textsc{Subset-Sum}/MITM exceeds $10^{120}$ Lloyd ops at $J\ge 87\text{--}706$. & Incommensurate high-scale ($|\Lambda_0|\sim\Mplred^4$) corridor $q \in [0.005135, 0.15122]\,\Mplred^2$ ($Q_3^{\max}=75{,}852$) or $[0.04472,0.15122]$ ($Q_3^{\mathrm{typ}}=1{,}000$), $J\sim 65\text{--}1{,}200$, iff Tadpole Conjecture fails and CDL eternal inflation percolates ($S_{\mathrm{CDL}}\ge 560$). \\
+\addlinespace[4pt]
+\textbf{4. Multi-Particle \& Entangled CKN}~\cite{BanksDraper2020,BlinovDraper2021} & Closed \& Lean-certified (\texttt{M7}) & $N\ge 2$ deletion leaves $\langle 0|H_0|0\rangle$ 100\% unchanged; unrestricted non-monotone 4D $w_1(Q^2)\in[0,1]$ forces $\rho_{\mathrm{vac}}/\rhoL \ge 4.98\times 10^{39}$ ($a_e$)--$9.07\times 10^{45}$ ($a_\mu$); 2-loop $e^+e^-$ forces $\Lambda_2 \ge 0.396\text{--}2.571\GeV$; QEC entanglement locks $\langle H_{\mathrm{loc}}\rangle$ identically. & Only genuinely non-semiclassical quantum gravity where spacetime curvature does \emph{not} source off local $\langle T_{\mu\nu}(x)\rangle$ of local QFT. \\
+\bottomrule
+\end{tabularx}
+\caption{Master synthesis of all four surviving loophole classes from \texttt{DOI-66}~\cite{DOI66_2026}, their certified quantitative exclusions, and their exact honest remaining surviving boundaries.}
+\label{tab:master_atlas}
+\end{table}
+
+% ============================================================================
+\section{Loophole 1: Global Kaloper--Padilla and Local 4-Form Sequestering}
+\label{sec:loophole1}
+% ============================================================================
+
+Unimodular gravity~\cite{Unruh1989} converts the cosmological constant into an integration constant without removing the 1-in-$10^{49}$ initial-condition tuning. Vacuum-energy sequestering~\cite{KP2014a,KP2014b,KPSZ2016} goes further by promoting global parameters to constrained Lagrange multipliers or 4-form fluxes so that the bare cosmological constant and radiative vacuum loops cancel dynamically. Here we establish four exact theorems separating what kills global and local sequestering from what genuinely survives (verified in \texttt{verify/shard\_a\_sequestering.py} and \texttt{M7\_Surviving\_Doors.lean}).
+
+\subsection{Global Kaloper--Padilla Sign Obstruction and Phase-Transition Dilution}
+In global Kaloper--Padilla (KP) sequestering~\cite{KP2014a}, varying the global auxiliary variables eliminates the bare vacuum energy and leaves an effective cosmological constant equal to one-quarter of the spacetime four-volume average of the trace of the localized matter stress-energy tensor:
+\begin{equation}
+  M_{\mathrm{Pl,red}}^2 G^\mu{}_\nu = \tau^\mu{}_\nu - \frac{1}{4}\delta^\mu{}_\nu \langle \tau^\alpha{}_\alpha\rangle_{V_4}, \qquad
+  \Lambda_{\mathrm{eff}} = \frac{1}{4}\langle \tau^\alpha{}_\alpha\rangle_{V_4} = \frac{1}{4}\left\langle (-1 + 3w)\rho \right\rangle_{V_4},
+  \label{eq:kp_global}
+\end{equation}
+where $\langle f\rangle_{V_4} \equiv (\int d^4x\sqrt{-g}\,f)/(\int d^4x\sqrt{-g})$ and $\tau^\alpha{}_\alpha = -\rho + 3p = (-1 + 3w)\rho$ in $(-,+,+,+)$ signature (independently verified in $(+,-,-,-)$).
+
+\begin{theorem}[Global KP Sign Obstruction and Exact Residuals]
+\label{thm:kp_sign}
+For any spacetime filled with fluids obeying $w_i \le 1/3$ and containing a strictly positive contribution from non-relativistic matter ($w_m = 0$, $\rho_m > 0$), $\Lambda_{\mathrm{eff}} < 0$ strictly (Lean: \texttt{global\_kp\_sign\_theorem}, \texttt{global\_kp\_eds\_exact\_residual}). Specifically:
+\begin{enumerate}
+  \item In an Einstein--de Sitter (EdS) universe, $\langle \rho_m\rangle_{V_4} = 3\rho_{m0}$ exactly (quadrature error $0.0$), giving
+  \begin{equation}
+    \frac{\Lambda_{\mathrm{eff}}^{\mathrm{EdS}}}{\rhoL} = -\frac{3}{4}\frac{\Omega_m}{\Omega_\Lambda} = -\frac{9459}{27388} = -0.345370.
+  \end{equation}
+  \item In flat $\Lambda$CDM truncated at today ($t_0 = 13.793\,\mathrm{Gyr}$, $\langle\rho_m\rangle/\rho_{m0} = 3.54845$, exact $\sinh$ vs.\ numerical quadrature relative error $1.51\times 10^{-51}$), $\Lambda_{\mathrm{eff}}/\rhoL = -0.408509$.
+  \item Extending into the infinite future de Sitter limit dilutes $\langle \rho_m\rangle/\rho_{m0}$ exponentially ($5.25\times 10^{-6}$ at $N=5$ $e$-folds, $3.01\times 10^{-12}$ at $N=10$, $1.09\times 10^{-63}$ at $N=50$) toward $0^-$.
+\end{enumerate}
+\end{theorem}
+
+Thus global KP cannot produce observed positive dark energy $\rhoL > 0$ without an AdS big-crunch / non-standard $w > 1/3$ cosmological phase or local 4-form fluxes. Next, consider a two-region history with a high-energy phase transition shifting the vacuum potential by $\Delta V > 0$ over four-volume $V_{\mathrm{PT}}$ followed by a late-universe four-volume $V_{\mathrm{late}}$:
+\begin{equation}
+  (V_{\mathrm{PT}} + V_{\mathrm{late}})\Lambda_{\mathrm{bare}} = -\big[V_{\mathrm{PT}}(V_0 + \Delta V) + V_{\mathrm{late}} V_0\big]
+  \implies \Delta\rho_{\mathrm{late}} = \Lambda_{\mathrm{bare}} + V_0 = -\frac{V_{\mathrm{PT}}}{V_{\mathrm{PT}} + V_{\mathrm{late}}}\Delta V.
+  \label{eq:kp_pt}
+\end{equation}
+Notice that the bare constant $V_0$ cancels identically (Lean: \texttt{global\_kp\_phase\_transition\_dilution}, \texttt{global\_kp\_eternal\_inflation\_kill}). Evaluating Eq.~\eqref{eq:kp_pt} using exact radiation domination above $1\MeV$ and exact flat-$\Lambda$CDM+radiation quadrature (separating $g_{*,0} = 3.363$ from $g_{*s,0} = 3.909$, relative error $0.0$) yields Table~\ref{tab:kp_pt}.
+
+\begin{table}[t]
+\centering
+\footnotesize
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+\textbf{Transition / Era} & \textbf{Epoch Model} & $T_{\mathrm{PT}}$ or $T_{\mathrm{reh}}$ & $V_{4,\mathrm{before}}/V_{4,\mathrm{today}}$ & $\Delta\rho_{\mathrm{late}}/\rhoL$ \\
+\midrule
+GUT Inflation & Slow-roll dS & $10^{15}\GeV$ & $6.040\times 10^{-139}$ & $-8.424\times 10^{-31}$ \\
+EW Inflation & Slow-roll dS & $10^2\GeV$ & $6.040\times 10^{-74}$ & $-8.424\times 10^{-18}$ \\
+EW Transition & Exact RD & $160\GeV$ & $3.456\times 10^{-75}$ & $-8.995\times 10^{-20}$ \\
+QCD Transition & Exact RD & $150\MeV$ & $7.347\times 10^{-59}$ & $-1.477\times 10^{-15}$ \\
+Low-Scale Inflation & Slow-roll dS & $10\MeV$ & $1.890\times 10^{-52}$ & $-2.654\times 10^{-13}$ \\
+Dark $1\keV$ & Exact $\Lambda$CDM+rad & $1\keV$ & $5.574\times 10^{-32}$ & $-2.214\times 10^{-9}$ \\
+Dark $1\eV$ ($z\approx 4257$) & Exact $\Lambda$CDM+rad & $1\eV$ & $4.318\times 10^{-17}$ & $-1.715\times 10^{-6}$ \\
+Dark $2.24\meV$ ($z\approx 8.54$) & Exact $\Lambda$CDM+rad & $2.24\meV$ & $5.766\times 10^{-5}$ & $-5.765\times 10^{-5}$ \\
+\bottomrule
+\end{tabular}
+\caption{Exact four-volume dilution of phase transitions in global Kaloper--Padilla sequestering (\texttt{verify/shard\_a\_sequestering.py}). Finite-duration transitions are harmlessly diluted, whereas eternal inflation violates $-\rhoL$ unless $f_{\mathrm{false}} \le \rhoL/\Delta V = 7.170\times 10^{-109}$ (GUT), $7.170\times 10^{-57}$ (EW), or $7.120\times 10^{-40}$ ($10\MeV$).}
+\label{tab:kp_pt}
+\end{table}
+
+This yields an important vacuous-dual result: standard finite-duration EW, QCD, and slow-roll inflationary transitions are diluted by $10^{-15}\text{--}10^{-31}$ and do \emph{not} kill global KP. Conversely, \textbf{eternal inflation} triggers a fatal AdS crunch exceeding $-\rhoL$ unless the false-vacuum four-volume fraction satisfies $f_{\mathrm{false}} \le \rhoL/\Delta V = 7.170\times 10^{-109}$ (GUT) or $7.120\times 10^{-40}$ ($10\MeV$).
+
+\subsection{Local 4-Form Sequestering: Exact \texorpdfstring{$\mu^4$}{mu\textasciicircum 4}-Cancellation Invariant and See-Saw Dichotomy}
+In manifestly local 4-form sequestering~\cite{KPSZ2016}, the global variables are promoted to spacetime-independent on-shell scalars coupled to two 4-form fluxes ($c, \hat c$) via smooth functions $\sigma(x)$ and $\hat\sigma(\hat x)$. For $\sigma(x) = x + \epsilon x^2$, the residual cosmological constant shift is
+\begin{equation}
+  \Delta\Lambda = -\frac{\mu^4}{2}\frac{\hat\sigma'}{\sigma'(x)}\frac{\hat c}{c}, \qquad
+  \left|\frac{\delta(\Delta\Lambda)}{\Delta\Lambda}\right|_{\mathrm{lin}} = \left|\frac{\sigma''(x)}{\sigma'(x)}\right|\frac{\rhoSM}{\mu^4} = \frac{2|\epsilon|}{|\sigma'(x)|}\frac{\rhoSM}{\mu^4} \le \delta_{\mathrm{stab}}.
+  \label{eq:local_4form}
+\end{equation}
+Solving the dark-energy matching condition $|\Delta\Lambda| = \rhoL$ for $\mu^4 = 2\rhoL\frac{|\sigma'(x)|}{|\hat\sigma'|}\left|\frac{c}{\hat c}\right|$ and substituting into the radiative stability bound cancels the unknown scale $\mu^4$ \emph{identically} (verified to $\le 3.70\times 10^{-51}$ across $\mu \in [10^{-12}, \Mplred]$ and $|\sigma'| \in [0.5, 10^{10}]$; Lean: \texttt{local\_4form\_mu\_cancellation\_invariant}):
+
+\begin{theorem}[Local 4-Form Exact $\mu^4$-Cancellation Invariant and Two-Branch Partition]
+\label{thm:local_4form}
+Any local 4-form sequestering model with $\sigma(x) = x + \epsilon x^2$ that simultaneously matches $|\Delta\Lambda| = \rhoL$ and maintains linearized radiative stability $\delta_{\mathrm{stab}}$ under SM vacuum shifts $\rhoSM$ satisfies
+\begin{equation}
+  |\epsilon|\cdot\left|\frac{\hat c}{c}\right| \le \delta_{\mathrm{stab}}\frac{|\sigma'(x)|^2}{|\hat\sigma'|}\frac{\rhoL}{\rhoSM}.
+  \label{eq:4form_invariant}
+\end{equation}
+This partitions the surviving parameter space into exactly two regimes:
+\begin{enumerate}
+  \item \textbf{Branch~1 (Linear / EFT-Valid Regime, $|x|\lesssim O(1)$, $|\sigma'(x)| = |\hat\sigma'| = O(1)$, $\delta_{\mathrm{stab}} = 1$):} The product $|\epsilon|\cdot|\hat c/c|$ is fine-tuned to (Lean: \texttt{local\_4form\_qed\_ae\_exclusion}, \texttt{local\_4form\_qed\_amu\_exclusion})
+  \begin{equation}
+    |\epsilon|\cdot\left|\frac{\hat c}{c}\right| \le
+    \begin{cases}
+      1.9457\times 10^{-49} & (a_e,\ \rhoSM^{1/4} = 3.3729\GeV), \\
+      3.2878\times 10^{-51} & (\text{Fan '23},\ \rhoSM^{1/4} = 9.355\GeV), \\
+      1.0645\times 10^{-52} & (a_\mu,\ \rhoSM^{1/4} = 22.0541\GeV), \\
+      2.518\times 10^{-55}\ /\ 7.159\times 10^{-121} & (\text{EW } 100\GeV\ /\ \Mplred).
+    \end{cases}
+  \end{equation}
+  \item \textbf{Branch~2 (Trans-Cutoff Quadratic See-Saw Regime, $|\epsilon x_0| \gg 1$):} Taking $\sigma(x) = x + x^2$ with $\epsilon = |\hat c/c| = |\hat\sigma'| = 1$, $|\sigma'(x_0)| = 1 + 2x_0 \approx 2\rhoSM/\mu^4 \gg 1$ saturates Eq.~\eqref{eq:4form_invariant} identically (Lean: \texttt{local\_4form\_nonlinear\_seesaw\_saturation}) with exact finite shift $1/2$ at $\delta V = +\rhoSM$ and see-saw scale $\mu_{\mathrm{ss}} = (\rhoL + \sqrt{\rhoL^2 + 4\rhoL\rhoSM})^{1/4} \approx (4\rhoSM\rhoL)^{1/8}$:
+  \begin{equation}
+    (\mu_{\mathrm{ss}},\, x_0 = \rhoSM/\mu_{\mathrm{ss}}^4) =
+    \begin{cases}
+      (3.269\keV,\ 1.134\times 10^{24}) & (a_e), \\
+      (5.444\keV,\ 8.720\times 10^{24}) & (\text{Fan '23}), \\
+      (8.359\keV,\ 4.846\times 10^{25}) & (a_\mu).
+    \end{cases}
+  \end{equation}
+\end{enumerate}
+In \textbf{both} branches, on-shell constancy $\partial_\mu \Lambda_{\mathrm{res}} \equiv 0$ enforces $(w_0, w_a) \equiv (-1, 0)$ strictly (Lean: \texttt{local\_4form\_constant\_w\_rigidity}).
+\end{theorem}
+
+The nonlinear see-saw branch is mathematically real and avoids explicit parameter tuning, but at the physical cost of evaluating $\sigma(\Lambda/\mu_{\mathrm{ss}}^4)$ at trans-cutoff arguments $x_0 \sim 10^{24}\text{--}10^{25}$ above the EFT scale $\mu_{\mathrm{ss}} \sim 3\text{--}8\keV$, demanding an exact UV-complete asymptotic monomial $\sigma(x) \sim x^2$. Moreover, both surviving corridors rigidly predict $(w_0, w_a) = (-1, 0)$, standing in $2.8\sigma$ (Pantheon+), $3.1\sigma$ (DESI+CMB), $3.8\sigma$ (Union3), and $4.2\sigma$ (DESY5) tension with DESI~DR2~\cite{DESI_DR2_2025}; accommodating dynamical dark energy would require an additional quintessence field, re-importing the $m_\phi \lesssim H_0 \sim 1.4\times 10^{-33}\eV$ hierarchy.
+
+% ============================================================================
+\section{Loophole 2: Universal All-Integer-\texorpdfstring{$p \ge 2$}{p >= 2} Lee--Wick / Fakeon Gravity}
+\label{sec:loophole2}
+% ============================================================================
+
+In \texttt{DOI-66}, K\"all\'en--Lehmann positivity forced the IR filter exponent $p \le 1$, capping $\Ldeg \le 73.16\,\mathrm{m}$ ($a_e$). Super-unitary Lee--Wick / fakeon gravity~\cite{LeeWick1969,AnselmiPiva2017,Anselmi2017,Anselmi2018,AnselmiPiva2018} evades K\"all\'en--Lehmann positivity by introducing complex-conjugate pole pairs with Euclidean propagator
+\begin{equation}
+  G_p(k_E) = \frac{1}{k_E^2}\,\Ffilt_p(k_E^2) = \frac{k_E^{2p-2}}{k_E^{2p} + L^{-2p}}, \qquad
+  L \equiv \Ldeg(p) = H_\Lambda^{-1}\left(\frac{\rhoL}{\rhoSM - \rhoL}\right)^{\!1/(2p)},
+  \label{eq:fakeon_prop}
+\end{equation}
+for any integer $p \ge 2$. Here we solve the exact static potential and force law for \emph{all} integers $p \ge 2$, falsify the naive $(r/L)^{2p-1}$ suppression expectation, and establish the forced lower bound $p \ge 15\text{--}18$ (verified in \texttt{verify/probe\_p2\_fakeon.py}, \texttt{verify/shard\_2\_all\_p\_fakeon.py}, and \texttt{QG\_Loopholes\_2\_3\_Closure.lean}).
+
+\subsection{Gate 00 Falsification: Universal Hookean \texorpdfstring{$O((r/L)^3)$}{O((r/L)\textasciicircum 3)} Force Deviation}
+Closing the 3D Fourier transform contour of $G_p(k_E)$ in the upper half-plane over the $p$ simple poles $k_m = L^{-1}e^{i\theta_m}$, $\theta_m = (2m+1)\pi/(2p)$ ($m = 0,\dots,p-1$), yields the exact closed-form potential and force ratios with $x \equiv r/L$:
+\begin{align}
+  \frac{V_p(r)}{V_N(r)} &= \frac{1}{p}\sum_{m=0}^{p-1} e^{-x\sin\theta_m}\cos(x\cos\theta_m), \label{eq:Vp_exact}\\
+  \frac{F_p(r)}{F_N(r)} &= \frac{1}{p}\sum_{m=0}^{p-1} e^{-x\sin\theta_m}\Big[\cos(x\cos\theta_m) + x\sin\big(\theta_m + x\cos\theta_m\big)\Big]. \label{eq:Fp_exact}
+\end{align}
+Direct numerical 3D Fourier integration matches Eq.~\eqref{eq:Vp_exact} to $1.874\times 10^{-16}$ ($p=2$) and $2.08\times 10^{-16}$ (all tested $p$), and \texttt{mpmath} radial differentiation matches Eq.~\eqref{eq:Fp_exact} to $3.21\times 10^{-101}$.
+
+\begin{theorem}[Universal Hookean Short-Distance Force Deviation]
+\label{thm:hookean}
+For \emph{every} integer $p \ge 2$, the $O(x^2)$ Yukawa force deviation vanishes identically, whereas the $O(x^3)$ Hookean deviation is strictly positive and bounded away from zero:
+\begin{equation}
+  1 - \frac{F_p(r)}{F_N(r)} = c_3(p)\left(\frac{r}{L}\right)^{\!3} + O\!\left(\left(\frac{r}{L}\right)^{\!5}\right), \qquad
+  c_3(p) = \frac{1}{3p\sin\!\left(\frac{3\pi}{2p}\right)} > \frac{2}{9\pi} = 0.0707355\dots,
+  \label{eq:c3_exact}
+\end{equation}
+following from the Euler--Beta integral $\int_0^\infty \frac{u^2\,du}{u^{2p}+1} = \frac{\pi}{2p\sin(3\pi/(2p))}$ (Lean: \texttt{fakeon\_kspace\_decomposition}, \texttt{fakeon\_universal\_hookean\_c3\_bound}). Only the momentum-space filter scales as $(kL)^{2p}$; in position space, the $p$-dependent subleading correction enters at $x^{2p}$ (e.g., $+x^4/8$ at $p=2$, $-x^6/144$ at $p=3$, $+x^8/5760$ at $p=4$). Moreover, every finite $p \ge 2$ exhibits a finite first repulsive zero-crossing $x_0(p) = r_0(p)/\Ldeg(p) \in [2.8529, 3.0705]$, converging monotonically to $x_0(\infty) = 2.869538$ solving $\Si(x) - \sin x = \pi/2$ ($r_0(\infty) = 15.4249\Gpc$).
+\end{theorem}
+
+\subsection{Multi-Scale Exclusions, Vainshtein Collapse, and \texorpdfstring{$p \to \infty$}{p -> inf} Asymptotics}
+By Universal Rational Vainshtein Collapse (Lean: \texttt{fakeon\_universal\_vainshtein\_collapse}), for \emph{any} rational nonlinear screening exponent $q = a/b > 0$ with $r_V^{q+1} = r_s \Ldeg^q$, the Vainshtein radius obeys $r_V \le \max(r_s, \Ldeg)$. Since $r_s(\odot) = 2.95\,\mathrm{km}$, $r_s(\mathrm{MW}) = 0.0957\pc$, $r_s(\mathrm{Cluster}) = 95.7\pc$, and $r_s(100\Mpc\ \mathrm{sphere}) = 0.0157\Mpc$, Vainshtein screening cannot rescue any $p$ whose $\Ldeg(p)$ falls below the observational probe radius.
+
+At $p=2$, even at the weakest QED $a_e$ floor ($\Ldeg = 736.38\AU$, $m_g = 1.791\times 10^{-21}\eV$), the Hookean perturbation $\delta a_r = +\frac{GM}{3\sqrt{2}\Ldeg^3}r$ produces anomalous perihelion precessions of $+3{,}367.2\,\mathrm{mas/cy}$ at Saturn ($7{,}164\times$ above Cassini $0.47\,\mathrm{mas/cy}$~\cite{INPOP21a}, unscreened even at $q=5$ where $r_V = 5.66\AU < 9.58\AU$), $+214.6\,\mathrm{mas/cy}$ at Mars ($5{,}364\times$ above $0.04\,\mathrm{mas/cy}$), $+114.6\,\mathrm{mas/cy}$ at Earth ($573\times$), and $+27.0\,\mathrm{mas/cy}$ at Mercury ($9.0\times$); gravity flips repulsive at $r_0 = 2{,}261.0\AU$ inside observed Gaia DR3 wide binaries ($10{,}000\text{--}30{,}000\AU$); and $m_g$ exceeds the LVK GWTC-3 bound ($1.27\times 10^{-23}\eV$~\cite{GWTC3}) by $141.0\times$ with complex-pole damping $\xi(40\Mpc) = 24.3$ to $\xi(500\Mpc) = 303.3$.
+
+Table~\ref{tab:fakeon_sweep} displays the full all-$p$ exclusion ladder (Lean: \texttt{fakeon\_p2\_saturn\_mars\_gaia\_kill}, \texttt{fakeon\_all\_p\_forced\_pmin\_brackets}, \texttt{fakeon\_exponent\_monotone\_exclusion}).
+
+\begin{table}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}cccccccl@{}}
+\toprule
+$p$ & $c_3(p)$ & $x_0(p)$ & $\Ldeg(p)$ ($a_e$) & $m_g(p)$ ($a_e$) [eV] & $\Ldeg$ (Fan '23) & $\Ldeg$ ($a_\mu$) & \textbf{Decisive Status (with Vainshtein)} \\
+\midrule
+2 & 0.235702 & 3.070471 & $736.38\AU$ & $1.791\times 10^{-21}$ & $265.50\AU$ & $112.62\AU$ & \textbf{KILLED:} Saturn $7{,}164\times$, Mars $5{,}364\times$, Gaia $2{,}261\AU$, LVK $141\times$ \\
+3 & 0.111111 & 2.885941 & $40.92\pc$ & $1.563\times 10^{-25}$ & $20.73\pc$ & $11.70\pc$ & Passes Solar/LVK; \textbf{KILLED} by Milky Way ($r_0 = 118.1\pc \ll 8.2\kpc$) \\
+4 & 0.090199 & 2.856543 & $4.381\kpc$ & $1.460\times 10^{-27}$ & $2.630\kpc$ & $1.713\kpc$ & \textbf{KILLED} by Milky Way ($66.1\%$ dev.\ at $10\kpc$, $r_0 = 12.51\kpc$) \\
+5 & 0.082405 & 2.852889 & $72.33\kpc$ & $8.841\times 10^{-29}$ & $48.10\kpc$ & $34.13\kpc$ & Passes MW; \textbf{KILLED} by Galaxy Clusters ($93.5\%$ dev.\ at $1\Mpc$) \\
+6 & 0.078567 & 2.854443 & $0.469\Mpc$ & $1.364\times 10^{-29}$ & $0.334\Mpc$ & $0.251\Mpc$ & \textbf{KILLED} by Galaxy Clusters ($54.5\%$ dev.\ at $1\Mpc$, $r_0 = 1.339\Mpc$) \\
+7 & 0.076375 & 2.856789 & $1.783\Mpc$ & $3.587\times 10^{-30}$ & $1.332\Mpc$ & $1.042\Mpc$ & Passes Clusters ($1.32\%$); \textbf{KILLED} by BAO ($100\%$ dev.\ at $100\Mpc$) \\
+14 & 0.072089 & 2.865450 & $97.89\Mpc$ & $6.533\times 10^{-32}$ & $83.99\Mpc$ & $73.76\Mpc$ & \textbf{KILLED} by BAO ($7.20\%$ dev.\ and $\Ldeg < 100\Mpc$) \\
+15 & 0.071913 & 2.865943 & $127.85\Mpc$ & $5.002\times 10^{-32}$ & $111.59\Mpc$ & $99.54\Mpc$ & $p_{\min}$ ($<5\%$ BAO) at $a_e$ ($3.31\%$), Fan '23 ($4.92\%$); $a_\mu$ needs $p\ge 16$ \\
+17/18 & 0.07165 & 2.86670 & $198.5\Mpc$ & $3.222\times 10^{-32}$ & $212.86\Mpc$ & $193.52\Mpc$ & $p_{\min}$ ($<1\%$ BAO): $p\ge 17$ ($a_e$: $0.90\%$), $p\ge 18$ (Fan '23 / $a_\mu$) \\
+\bottomrule
+\end{tabular}
+\caption{Exact all-$p$ super-unitary Lee--Wick / fakeon exclusion ladder (\texttt{verify/shard\_2\_all\_p\_fakeon.py}). Row 17/18 lists $p=17$ for $a_e$ and $p=18$ for Fan '23 and $a_\mu$.}
+\label{tab:fakeon_sweep}
+\end{table}
+
+\paragraph{Honest Surviving Boundary (Loophole~2).}
+Only extreme non-minimal pole orders $p \ge 15$ ($<5\%$ BAO, $a_e$) to $p \ge 18$ ($<1\%$ BAO, $a_\mu$) survive---requiring $\ge 30$-derivative gravitational operators with vanishing lower-order radiative counterterms $k^2,\dots,k^{2p-2}$. As $p \to \infty$, $V_p/V_N \to 1 - \frac{2}{\pi}\Si(r/L)$ with $\Ldeg(p) \to H_\Lambda^{-1} = 5.3754\Gpc$, asymptotically collapsing super-unitary local filters into strictly global $k = 0$ sequestering (Loophole~1).
+
+% ============================================================================
+\section{Loophole 3A: Time-Dependent Scalar Self-Tuning}
+\label{sec:loophole3a}
+% ============================================================================
+
+Scalar-tensor self-tuning attempts to neutralize arbitrary bare vacuum energy dynamically via non-minimal derivative couplings in Horndeski and Degenerate Higher-Order Scalar-Tensor (DHOST) theories. All symbolic Friedmann/Bianchi identities, perturbative sound speeds, and cosmological ODEs are verified in \texttt{verify/shard\_3a\_selftuning.py} (6/6 controls passed; all SymPy residuals identically $0$, Hamiltonian constraint $\le 2.13\times 10^{-11}$) and formalized in \texttt{QG\_Loopholes\_2\_3\_Closure.lean}.
+
+\subsection{Fab Four and DHOST Type~Ia Collapse}
+The four Fab Four Horndeski potentials~\cite{FabFour2012} ($\mathcal{L}_J = V_J(\phi) G^{\mu\nu}\nabla_\mu\phi\nabla_\nu\phi$, $\mathcal{L}_P = V_P(\phi) P^{\mu\nu\alpha\beta}\nabla_\mu\phi\nabla_\alpha\phi\nabla_\nu\nabla_\beta\phi$, $\mathcal{L}_R = V_R(\phi)\hat G$, $\mathcal{L}_G = V_G(\phi) R$) are closed across every branch (Lean: \texttt{fab\_four\_john\_ringo\_gw170817\_kill}, \texttt{george\_cassini\_and\_llr\_obstruction}):
+\begin{itemize}
+  \item \textbf{John and Paul (GW170817):} Exact SymPy Friedmann densities $\rho_{\mathrm{John}} = 9 H^2 V_J \dot\phi^2$ and $\rho_{\mathrm{Paul}} = 15 H^3 V_P \dot\phi^3$ fix $V_J\dot\phi^2/\Mplred^2 = \Omega_\Lambda/3$ at self-tuning, driving the tensor speed to $c_T = 1.2615$ ($|c_T/c - 1| = 0.2615$, \textbf{$2.615\times 10^{14}\times$} above the GW170817 bound $10^{-15}$~\cite{GW170817}) for John, and $c_T = 1.3028$ (\textbf{$3.028\times 10^{14}\times$}) for Paul.
+  \item \textbf{Ringo (GW170817 and BBN):} With $\rho_{\mathrm{Ringo}} = -24 H^3 \dot V_R$ and $c_T^2 - 1 = 8(\ddot V_R - H\dot V_R)/(\Mplred^2 + 8H\dot V_R)$, generic Ringo ($\ddot V_R = 0$) yields $c_T = 1.7809$ (\textbf{$7.809\times 10^{14}\times$} above GW170817). The tuned $c_T \equiv 1$ branch ($\dot V_R \propto a(t)$~\cite{Copeland2019}) forces $\rho_{\mathrm{Ringo}} \propto H^3 a \propto a^{-5}$ during radiation domination; at $a_{\mathrm{BBN}} = 1.676\times 10^{-10}$, $\Omega_{\mathrm{Ringo},0} = 0.6847$ gives $|\rho_{\mathrm{Ringo}}/\rho_{\mathrm{rad}}|_{\mathrm{BBN}} = 3.559\times 10^7$ (\textbf{$3.559\times 10^8\times$} above the $0.10$ BBN ceiling, capping $\Omega_{\mathrm{Ringo},0} \le 1.924\times 10^{-9}$) and cannot absorb phase-transition step jumps.
+  \item \textbf{George (Cassini, LLR, and BBN):} While $c_T = 1$, pure George ($\omega_{\mathrm{BD}} = 0$) gives $\gamma_{\mathrm{PPN}} = 0.5$ (\textbf{$21{,}739\times$} above Cassini $2.3\times 10^{-5}$~\cite{Bertotti2003}, requiring $\omega_{\mathrm{BD}} \ge 43{,}476.3$); Hubble-scale running gives $|\dot G/G| = H_0 = 6.893\times 10^{-11}\,\mathrm{yr}^{-1}$ (\textbf{$970.9\times$} above Lunar Laser Ranging $7.1\times 10^{-14}\,\mathrm{yr}^{-1}$); and tracking QCD/EW jumps violates LLR by $6.17\times 10^{46}\times$ / $3.86\times 10^{57}\times$. Stabilized extrema ($G_4'(\phi_0)=0$~\cite{SobralBlancoLombriser2020,SobralBlancoLombriser2021}) evade Cassini/LLR today only if $G_{\mathrm{eff}}$ shifted by $O(1)$ since BBN ($|\Delta G/G|_{\mathrm{BBN}} \le 0.10$) or if $\phi$ stayed frozen at $\phi_0$ (re-importing bare potential tuning).
+  \item \textbf{DHOST Type~Ia Collapse (Lean: \texttt{dhost\_type\_ia\_gw\_collapse}):} From $c_T^2 = f_0/(f_0 - A_1 X)$, GW170817 enforces $A_1 = A_2 = 0$~\cite{Langlois2018,CrisostomiKoyama2018}. Preventing gravitational-wave decay into dark energy ($\gamma \to \pi\pi$~\cite{Creminelli2018}) restricts to $\alpha_H + 2\beta_1 = 0$ ($A_3 X = 4 f_X$), and combining $c_s \neq 1$ GW-induced instabilities~\cite{Creminelli2019} with astrophysical Vainshtein-breaking bounds ($|\Upsilon_1| \le O(10^{-2}\text{--}10^{-1})$ vs.\ $O(1)$ self-tuning) collapses $f_X = A_3 = A_4 = A_5 = 0$ identically, reducing DHOST Type~Ia to conformal Horndeski $G_4(\phi)R + K + G_3$ bounded by LLR $|\alpha_M| \le 1.0300\times 10^{-3}$ and strong-coupling scale $\Lambda_3 = (\Mplred H_0^2)^{1/3} = 1.7138\times 10^{-13}\eV$ ($1{,}151\,\mathrm{km}$).
+\end{itemize}
+
+\subsection{Well-Tempered Cosmology: Exact Phase-Transition to BBN Dichotomy}
+Well-Tempered Cosmology~\cite{ApplebyLinder2018,Emond2019,ApplebyLinder2020a,ApplebyLinder2020b} exploits a degeneracy between the Friedmann and scalar equations on a de Sitter attractor ($c_T = 1$) so that $H_{\mathrm{dS}}$ is independent of the bare vacuum energy $\rho_{\mathrm{bare}}$.
+
+\begin{theorem}[Well-Tempered Radiation Obstruction and PT$\to$BBN Dichotomy]
+\label{thm:wt}
+\begin{enumerate}
+  \item \textbf{Pure Shift+Tadpole Obstruction (Lean: \texttt{wt\_pure\_shift\_tadpole\_kills\_rd}):} For $K = -\sigma\phi$, $G_3 = \beta\ln X$, the $\ddot\phi$ term drops identically from the scalar equation $\mathcal{E}_\phi = 0$, leaving $-18 H^2\beta - 6\dot H\beta - \sigma = 0$, which strictly forbids Radiation Domination ($\dot H + 2H^2 = 0$).
+  \item \textbf{Full Dynamical WT KGB ($K = c_2 X - \sigma\phi$, $G_3 = -\frac{c_2\sqrt{2}}{3H_{\mathrm{dS}}}\sqrt{X} + \beta\ln X$, $\sigma = -18 H_{\mathrm{dS}}^2\beta$; Lean: \texttt{wt\_de\_sitter\_degeneracy\_and\_pt\_bbn\_dichotomy}):} While pure asymptotic de Sitter is confirmed genuinely invariant across $10^{10}$ variation in $\rho_{\mathrm{bare}}$ ($|H_{\mathrm{end}}/H_{\mathrm{dS}} - 1| = 0.0$, max Hamiltonian residual $4.55\times 10^{-13}$), because $H_0/H_{\mathrm{QCD}} = 1.108\times 10^{-22}$ and $H_0/H_{\mathrm{EW}} = 3.997\times 10^{-29}$, any cosmological phase transition faces an exact dichotomy:
+  \begin{itemize}
+    \item \emph{Slow relaxation ($\tau_{\mathrm{relax}} \sim H_0^{-1}$, $\beta \sim \Mplred$):} Negative vacuum drops crash the universe before BBN ($N_{\mathrm{end}} = 0.775 < 5.68$ for QCD; $1.856 < 13.25$ for EW), while positive residuals yield $\rho_{\mathrm{eff}}/\rho_r(\mathrm{BBN}) = 1.418\times 10^9$ (ODE QCD; static $4.524\times 10^8$) and $6.101\times 10^{19}$ (ODE EW; static $2.828\times 10^{19}$), exceeding the $0.10$ BBN bound by $1.42\times 10^{10}\times$ and $6.10\times 10^{20}\times$ and re-importing $1$-in-$10^{19}$ to $10^{55}$ ($\Delta\rho_{\mathrm{EW}}/\rhoL = 3.971\times 10^{54}$) pre-tuning.
+    \item \emph{Fast relaxation ($\tau_{\mathrm{relax}} \sim H_{\mathrm{PT}}^{-1}$):} Raising $H_{\mathrm{dS}} \sim H_{\mathrm{PT}}$ destroys BBN ($2.07\times$--$6.96\times 10^4\times$ over $\rho_r$). Keeping $H_{\mathrm{dS}} = H_0$ requires $\alpha_\beta \equiv \beta/\Mplred \ge 1.045\times 10^{32}$ (QCD) or $4.347\times 10^{40}$ (EW), where the exact SymPy de Sitter sound speed
+    \begin{equation}
+      c_s^2(\mathrm{dS}) = -\frac{1}{3} + \frac{u^2 + 8u + 4}{18\alpha_\beta^2 u(u+1)^3}
+    \end{equation}
+    is strictly negative ($c_s^2(\mathrm{dS}) < 0$) for all $u \ge 1, \alpha_\beta \ge 1$ (0\% healthy subluminal parameter space by $\alpha_\beta = 1000$).
+  \end{itemize}
+\end{enumerate}
+\end{theorem}
+
+\paragraph{Honest Surviving Boundary (Loophole~3A).}
+Only purely asymptotic post-phase-transition de Sitter KGB ($c_T=1$, narrow transient stability $c_2 < 0$, $\alpha_\beta \lesssim 0.5$) survives---viable \emph{only if} an independent UV sector has already canceled all EW/QCD vacuum jumps to $\le 0.1\,\rho_r(1\MeV)$ before BBN.
+
+% ============================================================================
+\section{Loophole 3B: Bousso--Polchinski Discrete Flux Landscape}
+\label{sec:loophole3b}
+% ============================================================================
+
+The Bousso--Polchinski (BP) mechanism~\cite{BoussoPolchinski2000} cancels a large negative bare constant $\Lambda_0 < 0$ against $J$ quantized 4-form fluxes $n_i \in \mathbb{Z}$ of charges $q_i$: $\Lambda = \Lambda_0 + \frac{1}{2}\sum_{i=1}^J q_i^2 n_i^2 \in (0, \Delta\Lambda]$. All lattice counts, $\theta_3$-saddle approximations, tadpole bounds, \textsc{Subset-Sum}/MITM complexity thresholds, and exact curved Coleman--De Luccia (CDL) instanton actions are verified in \texttt{verify/shard\_3b\_flux\_landscape.py} (3/3 controls passed: $J=2,3,4$ lattice-to-continuum ratios $0.9991\text{--}1.0030$, $J=12$ MITM slope $0.500000$, curved CDL errors $\le 7.78\times 10^{-48}$) and formalized in \texttt{QG\_Loopholes\_2\_3\_Closure.lean}. Working in reduced Planck units ($\Mplred = 1$):
+
+\begin{theorem}[BP Low-Scale Exclusion, High-Scale Pinch, and Complexity / CDL Bounds]
+\label{thm:bp}
+\begin{enumerate}
+  \item \textbf{Low-Scale Bare Exclusion (Lean: \texttt{bp\_low\_scale\_fixed\_q\_empty\_shell}):} For $|\Lambda_0| \le (100\GeV)^4 = 2.843\times 10^{-66}\,\Mplred^4$ and any Planckian charge $q \ge 0.001$, $\frac{1}{2}q^2 \ge 5\times 10^{-7} \gg |\Lambda_0|$ leaves \textbf{zero} nonzero flux vectors in the cancellation shell (100\% excluded). Shrinking $q = q_{\mathrm{rel}}\sqrt{|\Lambda_0|}$ restores $N_{\mathrm{vac}} \ge 1$ ($J_{\min} = 54\text{--}63$ at $q_{\mathrm{rel}}=0.1$; $107\text{--}136$ at $q_{\mathrm{rel}}=0.2$), but collapses the bulk-volume species scale $\Lambda_{\mathrm{sp}}$ below collider bounds: at $q_{\mathrm{rel}} = 0.1$, $\Lambda_{\mathrm{sp}} \le 6.54\times 10^{-17}\GeV$ ($V_1$: $q=2\pi/\sqrt{\mathcal{V}}$) or $\le 12.6\GeV$ ($V_2$: $q=2\pi/\mathcal{V}$); at $q_{\mathrm{rel}} = 0.2$, $\Lambda_{\mathrm{sp}} \le 1.31\times 10^{-16}\GeV$ ($V_1$) or $\le 17.8\GeV$ ($V_2$).
+  \item \textbf{High-Scale ($|\Lambda_0| = \Mplred^4$) Pinch (Lean: \texttt{bp\_tadpole\_and\_species\_scale\_pinch}):} Continuous shell counting requires $q \le q_{\max} = 0.15122\,\Mplred^2$ (sparse $\theta_3$-saddle vacua above $q_{\max}$, e.g.\ $J_{\min} = 4{,}581$ at $q=0.2$, violate the Tadpole Conjecture~\cite{Bena2020}). Below, the D3-tadpole ceiling $N_{\mathrm{flux}} \le Q_3$ enforces
+  \begin{equation}
+    q_{\min}(Q_3^{\max} = 75{,}852) = 0.005135\ (Q_{\mathrm{full}})\ /\ 0.003631\ (Q_{\mathrm{half}}), \qquad
+    q_{\min}(Q_3^{\mathrm{typ}} = 1{,}000) = 0.04472\ (Q_{\mathrm{full}})\ /\ 0.03162\ (Q_{\mathrm{half}}),
+  \end{equation}
+  where Taylor--Wang's maximal F-theory CY4 ($\chi_{\max} = 1{,}820{,}448$, $Q_3^{\max} = 75{,}852$, $h^{3,1} = 303{,}148$~\cite{TaylorWang2015}) itself violates the Tadpole Conjecture ($\alpha_{\mathrm{TC}} h^{3,1} \ge 101{,}049 > 75{,}852$ for $\alpha_{\mathrm{TC}} \ge 1/3$) if all complex-structure moduli are flux-stabilized. Uniform charges $q_i = q$ fail generically (hit probability $\le 2\Delta\Lambda/q^2 = 5.43\times 10^{-115}$ at $q = 0.005135$, tightening to $\le 5.73\times 10^{-118}$ for $q \ge 0.05$).
+  \item \textbf{Denef--Douglas Complexity and CDL Vacuum Stability (Lean: \texttt{bp\_subset\_sum\_and\_cdl\_quench}):} Binary fluxes $n_i \in \{0,1\}$ embed NP-hard \textsc{Subset-Sum} at $\sim 415$-bit precision~\cite{DenefDouglas2006}. Single-patch brute-force search fails at $J_{\min}$ ($N_{\mathrm{ball}} \sim 10^{118}\text{--}10^{120}$), and meet-in-the-middle (MITM) exceeds the cosmic Lloyd bound ($10^{120}$ operations~\cite{Lloyd2002}) at $J_{\mathrm{comp}} = 87$ ($q = 0.001$) to $706$ ($q = 0.1$). Eternal inflation bypasses single-patch search only if dS$\to$dS transitions percolate around terminal AdS traps while our vacuum maintains CDL bounce action $S_{\mathrm{CDL}} \ge 560$~\cite{ColemanDeLuccia1980}: measuring membrane tension relative to BPS ($\eta_{\mathrm{BPS}} = \sigma/\sigma_{\mathrm{BPS}}$, $\sigma_{\mathrm{BPS}} = \sqrt{2}q$), sub-BPS tensions $\eta_{\mathrm{BPS}} < 0.1346$ at $q = 0.05$ ($S_{\mathrm{CDL}} = 181.26$ at $\eta_{\mathrm{BPS}} = 0.1$) or $\eta_{\mathrm{BPS}} < 0.1904$ at $q = 0.10$ ($S_{\mathrm{CDL}} = 45.32$ at $\eta_{\mathrm{BPS}} = 0.1$) decay faster than observed vacuum stability.
+\end{enumerate}
+\end{theorem}
+
+\paragraph{Honest Surviving Boundary (Loophole~3B).}
+The discrete flux landscape survives strictly inside the \textbf{incommensurate} high-scale ($|\Lambda_0| \sim \Mplred^4$) corridor $q \in [0.005135, 0.15122]\,\Mplred^2$ ($Q_3^{\max} = 75{,}852$) or $[0.04472, 0.15122]$ ($Q_3^{\mathrm{typ}} = 1{,}000$), with $J \sim 65\text{--}1{,}200$ (e.g.\ $q = 0.05$ gives $J_{\min} = 116$, $Q_{\mathrm{half}} = 400$, $\Lambda_{\mathrm{sp}} = 1.94\times 10^{16}\GeV$ [$V_1$] / $1.88\times 10^{17}\GeV$ [$V_2$]), contingent on (i)~Tadpole Conjecture evasion in non-asymptotic moduli sectors and (ii)~eternal-inflation CDL percolation around AdS/decompactification traps with $S_{\mathrm{CDL}} \ge 560$.
+
+% ============================================================================
+\section{Loophole 4: Multi-Particle and Entangled Fock-Space CKN}
+\label{sec:loophole4}
+% ============================================================================
+
+Proponents of holographic CKN bounds~\cite{BanksDraper2020,BlinovDraper2021,BramanteGould2020a,BramanteGould2020b} have suggested that removing black-hole-forming \emph{multi-particle} Fock states ($N \ge 2$), dropping complete monotonicity of the single-photon momentum weight $w_1(Q^2) \in [0, 1]$, or encoding the vacuum in a holographic quantum error-correcting (QEC) code could evade the $10^{48}\text{--}10^{52}\times \rhoL$ single-particle proper-time floor. We close all four mechanisms in \texttt{verify/shard\_b\_multiparticle\_ckn.py} (\texttt{ALL\_CONTROLS\_PASSED = True}) and \texttt{M7\_Surviving\_Doors.lean}.
+
+\subsection{Theorem B1: Exact 1-Particle Vacuum-Energy Rigidity}
+For any free bosonic mode $\omega > 0$ and arbitrary finite truncation $N \ge 2$, the ladder selection rule $\langle n|a^\dagger|0\rangle = \delta_{n,1}$ forces $q|0\rangle$ and $p|0\rangle$ into $\operatorname{span}\{|1\rangle\}$. Consequently, deleting \emph{all} $N \ge 2$ Fock states leaves $\langle 0|H_0|0\rangle = \frac{1}{2}\omega$ and $\operatorname{Im}\langle 0|[q, p]|0\rangle = 1$ \textbf{100\% invariant} (verified to error $0.0$ across $N_{\max} = 1,\dots,7$; Lean: \texttt{fock\_n\_ge\_2\_deletion\_invariance}), whereas deleting $|1\rangle$ collapses both to $0.0$. Multi-particle Fock-number thinning preserving $|0\rangle, |1_{\mathbf{k}}\rangle$ removes zero free QED vacuum energy.
+
+\subsection{Theorem B2: Unrestricted 4D Euclidean Blum-Kernel Neyman--Pearson Theorem}
+Dropping complete monotonicity entirely, consider any $O(4)$-invariant modified photon propagator $D_{\mu\nu}(Q) = \frac{g_{\mu\nu}}{Q^2} w_1(Q^2)$ with \emph{arbitrary measurable} $w_1(Q^2) \in [0, 1]$ (non-monotone, oscillatory, or sharp). By uniqueness of the Stieltjes transform on $(0,\infty)$, the 1-loop lepton magnetic moment is governed by the exact Blum (2003) / Bernecker--Meyer (2011) kernel~\cite{Blum2003,BerneckerMeyer2011}:
+\begin{equation}
+  a_\ell[w_1] = \frac{\alpha}{\pi}\int_0^\infty ds\, K_E(s)\, w_1(s m_\ell^2), \qquad
+  K_E(s) = \frac{(1 - x(s))^3}{x(s)(2 - x(s))}, \qquad
+  s = \frac{x^2}{1 - x},
+  \label{eq:blum_kernel}
+\end{equation}
+verified to $0.0$ on the Schwinger sum rule $\int_0^\infty K_E(s)\,ds = 1/2$, $1.81\times 10^{-31}$ against massive-photon QED, and $1.327\times 10^{-30}$ against the un-simplified textbook Blum formula (Lean: \texttt{blum\_kernel\_algebraic\_identity}). Setting $g(x) \equiv K_E(s(x))/s(x) = (1-x)^4/(x^3(2-x))$ gives the exact 1-line global monotonicity proof (Lean: \texttt{blum\_ratio\_strictly\_decreasing\_deriv}):
+\begin{equation}
+  \frac{d}{dx}\ln g(x) = -\frac{4}{1-x} - \frac{3}{x} + \frac{1}{2-x} = -\frac{4x(2-x) + (1-x)(6-4x)}{x(1-x)(2-x)} < 0 \qquad \forall x \in (0, 1).
+\end{equation}
+Hence, for the linear $O(4)$ vacuum-energy functional $\rho_{\mathrm{vac}}[w_1] = c_{\mathrm{reg}}\int_0^\infty Q^2\,d(Q^2)\,w_1(Q^2)$, the sharp cutoff $w_1 = \mathbf{1}_{Q \le \Lambda_{\mathrm{4D}}}$ uniquely minimizes $\rho_{\mathrm{vac}}[w_1]$ over all measurable $w_1 \in [0, 1]$ (Lean: \texttt{discrete\_unrestricted\_np\_optimality}, \texttt{unrestricted\_4d\_qed\_vacuum\_floors}), with $\delta a_\ell = -\frac{\alpha}{2\pi}(1-x(S))^2 \sim -\frac{\alpha}{2\pi}(m_\ell/\Lambda_{\mathrm{4D}})^4$. This is independently confirmed by a 4,000-bin HiGHS linear program (relative optimality gap $2.900\times 10^{-5}$ at $a_\mu$) and 50,000 adversarial non-monotone probes (zero violations). Table~\ref{tab:ckn_4d} records the resulting unrestricted floors: even under the most conservative $O(4)$ direct-$\langle T_{00}\rangle$ prefactor $\Lambda_{\mathrm{4D}}^4/(64\pi^2)$, the vacuum energy exceeds $\rhoL$ by $4.98\times 10^{39}\times$ ($a_e$) to $9.07\times 10^{45}\times$ ($a_\mu$).
+
+\begin{table}[t]
+\centering
+\footnotesize
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+\textbf{Precision Channel} & $\Lambda_{\mathrm{4D}}$ [GeV] & $O(4)$ $\langle T_{00}\rangle$: $\Lambda_{\mathrm{4D}}^4/(64\pi^2)$ & 1-Loop Eff.: $\Lambda_{\mathrm{4D}}^4/(32\pi^2)$ & 3D Cutoff: $\Lambda_{\mathrm{4D}}^4/(8\pi^2)$ \\
+\midrule
+$a_e$ ($10^{-12}$) & $0.09433$ & $\mathbf{18.82\MeV}$ ($4.978\times 10^{39}\,\rhoL$) & $22.38\MeV$ ($9.956\times 10^{39}\,\rhoL$) & $31.65\MeV$ ($3.982\times 10^{40}\,\rhoL$) \\
+Fan '23 ($1.3\times 10^{-13}$) & $0.15710$ & $\mathbf{31.34\MeV}$ ($3.829\times 10^{40}\,\rhoL$) & $37.27\MeV$ ($7.659\times 10^{40}\,\rhoL$) & $52.70\MeV$ ($3.064\times 10^{41}\,\rhoL$) \\
+$a_\mu$ ($10^{-9}$) & $3.46535$ & $\mathbf{0.6912\GeV}$ ($9.066\times 10^{45}\,\rhoL$) & $0.8220\GeV$ ($1.813\times 10^{46}\,\rhoL$) & $1.1625\GeV$ ($7.253\times 10^{46}\,\rhoL$) \\
+\bottomrule
+\end{tabular}
+\caption{Unrestricted non-monotone 4D Euclidean QED vacuum-energy floors (\texttt{verify/shard\_b\_multiparticle\_ckn.py}).}
+\label{tab:ckn_4d}
+\end{table}
+
+\subsection{Theorems B3 and B4: 2-Loop \texorpdfstring{$e^+e^-$}{e+e-} Support Floors and QEC Local-Energy Lock}
+\begin{itemize}
+  \item \textbf{2-Loop $e^+e^-$ Optical-Theorem Bound} (Lean: \texttt{twoloop\_pointwise\_positivity\_support\_bound}): The exact 2-loop $e^+e^-$ vacuum-polarization dispersion integral
+  \begin{equation}
+    a_\ell^{\mathrm{VP}(e)}[w_2] = \frac{1}{3}\left(\frac{\alpha}{\pi}\right)^{\!2}\int_{4m_e^2}^\infty \frac{ds}{s}\, R_e(s)\, K_\ell(s/m_\ell^2)\, w_2(s)
+  \end{equation}
+  matches the analytic value $(\frac{119}{36}-\frac{\pi^2}{3})(\alpha/\pi)^2$ to relative error $1.493\times 10^{-29}$ (closed-form kernel error $5.34\times 10^{-32}$). Because $R_e(s)K_\ell(s/m_\ell^2) > 0$ pointwise on $(4m_e^2, \infty)$, any measurable 2-particle weight $w_2(s)\in[0,1]$ supported on $s \le \Lambda_2^2$ incurs at least the tail deficit, forcing
+  \begin{equation}
+    \Lambda_2 \ge 0.3956\GeV\ (a_e), \qquad 1.0973\GeV\ (\text{Fan '23}), \qquad 2.5711\GeV\ (a_\mu),
+  \end{equation}
+  complementing direct collider unitarity (LEP2 $209\GeV$, LHC Drell--Yan $3{,}000\GeV$).
+  \item \textbf{Local-2-Body-Faithful QEC Rigidity} (Lean: \texttt{qec\_local\_energy\_lock\_exact}, \texttt{qec\_local\_energy\_\allowbreak holder\_stability}, \texttt{qec\_entanglement\_non\_escape\_corollary}): On the explicit 5-qubit \texttt{[[5,1,3]]} AME(5,2) pure code state $|0_L\rangle$~\cite{Laflamme1996} (all 10 2-qubit reduced density matrices equal $I_4/4$ to $0.0$) and the 6-qubit even-parity state $\rho_{\mathrm{par6}} = (I + Z^{\otimes 6})/64$ (all 15 2-qubit RDMs equal $I_4/4$ to $0.0$), every local 2-body Hamiltonian $H_{\mathrm{loc}} = \sum_{i<j} h_{i,j}$ obeys $\langle H_{\mathrm{loc}}\rangle_{\mathrm{code}} \equiv \langle H_{\mathrm{loc}}\rangle_{\mathrm{ref}}$ (verified to $0.0$ for AME5 and $3.55\times 10^{-15}$ for $\rho_{\mathrm{par6}}$, whereas the product control $|00000\rangle$ shifts by $-9.00$). Under a trace-distance perturbation $\rho_\epsilon = (1-\epsilon)\rho_{\mathrm{AME}} + \epsilon|00000\rangle\langle 00000|$ ($\epsilon = 0.05$), the H\"older stability bound is strictly respected ($0.450 \le 2.587$). \emph{Contrapositive meaning:} the very QEC entanglement property that conceals global holographic codes from local observers simultaneously locks every local 2-body energy density $\langle T_{\mu\nu}\rangle$ to its ordinary local QFT value.
+\end{itemize}
+
+\paragraph{Honest Surviving Boundary (Loophole~4).}
+The sole surviving escape for holographic CKN is genuinely \textbf{non-semiclassical quantum gravity}, where spacetime curvature does \emph{not} source off the local expectation value $\langle T_{\mu\nu}(x)\rangle$ of local QFT.
+
+% ============================================================================
+\section{Formal Lean 4.36.0 Trust Boundary and Provenance Disclosure}
+\label{sec:disclosure}
+% ============================================================================
+
+\subsection{Machine-Checked Formal Proof Archives (Zero Mathlib, Standard Axioms Only)}
+Two standalone zero-Mathlib Lean~4.36.0 archives certify the discrete and algebraic core of this work with \texttt{exit 0}, \texttt{0 sorry}, \texttt{0 warnings}, and only standard Lean kernel axioms (\texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound}) verified across every public theorem via \texttt{\#print axioms}:
+\begin{itemize}
+  \item \texttt{M7\_Surviving\_Doors.lean} (843~LOC, 20/20 public theorems = 19 physics/algebra theorems + 1 complete 14/14 constructive non-vacuity witness \texttt{m7\_non\_vacuity\_witness}; SHA-256 \texttt{a0b977f309903c12\allowbreak 4a58b03af0fed6d8\allowbreak 658f7e79f86ce07e\allowbreak b0743846fbca4d09}): covers Loopholes~1 and~4.
+  \item \texttt{QG\_Loopholes\_2\_3\_Closure.lean} (776~LOC, 16/16 public theorems + 3 \texttt{finSum} helpers + constructive witness \texttt{qg\_loopholes\_2\_3\_witness}; SHA-256 \texttt{ab1834e354c0179b\allowbreak 73686c967417167a\allowbreak 6d3644875e7dd254\allowbreak 5c9ca3caff8450e3}): covers Loopholes~2, 3A, and~3B.
+\end{itemize}
+\textbf{Explicit Trust Boundary:} The Lean archives prove exact integer/rational algebraic identities, discrete finite-sum inequalities, monotonicity bounds, and master conjunctions with zero external dependencies. Floating-point quadratures, SymPy differential variations, HiGHS linear programming, ODE integrations, and observational datasets (Planck~2018, CODATA~2022, $a_e$/$a_\mu$, INPOP21a, GW170817, GWTC-3, DESI~DR2) are independently verified by the six reproducible Python scripts in \texttt{verify/} (recorded in \texttt{verify/verification\_receipt.json}).
+
+\subsection{Methodology and AI Provenance Disclosure}
+All mathematical derivations, Lean~4.36.0 proofs, Python verification scripts, and manuscript prose in this repository were generated autonomously by AI research agents operating under an explicit adversarial verification protocol (necessary-conditions inversion, shared control verification, decoupled Blind-Critic sign-off recorded in \texttt{audit/CRITIC\_M7\_SIGNOFF.md} with 0 residual P0 / 0 residual P1 defects, and vacuous-dual checking). Human participation (Josh Roberts) was restricted strictly to problem framing, epistemic/reasoning heuristics, and repository curation; no human authored the derivations, proofs, code, or text. This artifact has not yet undergone traditional human peer review; all formal proofs and numerical verification scripts are released openly under \texttt{Apache-2.0} (prose \texttt{CC-BY-4.0}) so any reader can audit every claim with a single command (\texttt{make all}).
+
+\bibliographystyle{unsrtnat}
+\bibliography{references}
+
+\end{document}

@@ -1,0 +1,354 @@
+{
+  "fourier_control": {
+    "max_fourier_abs_err": 1.8735013540549517e-16,
+    "max_deriv_err": 1.6704779438076223e-52,
+    "small_x_taylor_err_at_1e-3": 2.357022519793139e-17,
+    "all_passed": true
+  },
+  "p2_anchors": {
+    "L_deg_ae_au": 736.3826417956568,
+    "L_deg_fan23_au": 265.4991996272123,
+    "L_deg_amu_au": 112.62055638237656,
+    "m_g_ae_ev": 1.7912554115092635e-21,
+    "repulsive_zero_crossing_u": 2.1711506164259973,
+    "repulsive_zero_crossing_r_over_L": 3.070470647704351,
+    "repulsive_zero_crossing_au": 2261.0412871125513
+  },
+  "solar_system_perihelion": [
+    {
+      "a_au": 0.387098,
+      "e": 0.20563,
+      "T_yr": 0.24084608632057392,
+      "frac_force_dev_at_a": 3.422904827114571e-11,
+      "dot_omega_exact_mas_cy": 27.03510047628008,
+      "dot_omega_analytic_mas_cy": 27.045250552683285,
+      "rel_diff_exact_vs_hookean": 0.0003754406761725253,
+      "planet": "Mercury",
+      "bound_mas_cy": 3.0,
+      "ref": "Pitjeva 2013 / MESSENGER (~3 mas/cy)",
+      "violation_factor": 9.011700158760027,
+      "min_l_deg_au_required": 1532.4010953244585
+    },
+    {
+      "a_au": 1.000001,
+      "e": 0.016709,
+      "T_yr": 1.000020386774884,
+      "frac_force_dev_at_a": 5.898500466999156e-10,
+      "dot_omega_exact_mas_cy": 114.62104743070128,
+      "dot_omega_analytic_mas_cy": 114.73110998242885,
+      "rel_diff_exact_vs_hookean": 0.0009602298547664961,
+      "planet": "Earth",
+      "bound_mas_cy": 0.2,
+      "ref": "Pitjeva 2013 (~0.2 mas/cy)",
+      "violation_factor": 573.1052371535063,
+      "min_l_deg_au_required": 6116.669312097828
+    },
+    {
+      "a_au": 1.523679,
+      "e": 0.093405,
+      "T_yr": 1.8808251578628448,
+      "frac_force_dev_at_a": 2.0857244232157754e-09,
+      "dot_omega_exact_mas_cy": 214.55647478099988,
+      "dot_omega_analytic_mas_cy": 214.87138749690007,
+      "rel_diff_exact_vs_hookean": 0.0014677381152054577,
+      "planet": "Mars",
+      "bound_mas_cy": 0.04,
+      "ref": "Pitjeva 2013 / MRO (~0.04 mas/cy)",
+      "violation_factor": 5363.911869524997,
+      "min_l_deg_au_required": 12890.331529049834
+    },
+    {
+      "a_au": 5.2044,
+      "e": 0.0489,
+      "T_yr": 11.873102159945796,
+      "frac_force_dev_at_a": 8.289654989451829e-08,
+      "dot_omega_exact_mas_cy": 1353.9537361078646,
+      "dot_omega_analytic_mas_cy": 1360.7467746643413,
+      "rel_diff_exact_vs_hookean": 0.005017186610824828,
+      "planet": "Jupiter",
+      "bound_mas_cy": 24.0,
+      "ref": "Pitjeva 2013 (~24 mas/cy)",
+      "violation_factor": 56.41473900449436,
+      "min_l_deg_au_required": 2824.2365580463597
+    },
+    {
+      "a_au": 9.5826,
+      "e": 0.0565,
+      "T_yr": 29.664241111355835,
+      "frac_force_dev_at_a": 5.158257899540207e-07,
+      "dot_omega_exact_mas_cy": 3367.1804042674676,
+      "dot_omega_analytic_mas_cy": 3398.379856168199,
+      "rel_diff_exact_vs_hookean": 0.009265750020756218,
+      "planet": "Saturn",
+      "bound_mas_cy": 0.47,
+      "ref": "Cassini / Pitjeva 2013 & INPOP19a (~0.47 mas/cy, conservative 2.0 mas/cy)",
+      "violation_factor": 7164.2136261009955,
+      "min_l_deg_au_required": 14195.79497788338
+    },
+    {
+      "a_au": 19.2184,
+      "e": 0.0463,
+      "T_yr": 84.25274217349089,
+      "frac_force_dev_at_a": 4.132204884805296e-06,
+      "dot_omega_exact_mas_cy": 9479.98078782448,
+      "dot_omega_analytic_mas_cy": 9657.195518150305,
+      "rel_diff_exact_vs_hookean": 0.018693574838614672,
+      "planet": "Uranus",
+      "bound_mas_cy": 50.0,
+      "ref": "Outer-planet ephemerides (~50 mas/cy)",
+      "violation_factor": 189.59961575648958,
+      "min_l_deg_au_required": 4230.412274793127
+    },
+    {
+      "a_au": 30.1104,
+      "e": 0.0095,
+      "T_yr": 165.22775031759303,
+      "frac_force_dev_at_a": 1.57672379454437e-05,
+      "dot_omega_exact_mas_cy": 18415.294798018607,
+      "dot_omega_analytic_mas_cy": 18958.167965306573,
+      "rel_diff_exact_vs_hookean": 0.02947947199554884,
+      "planet": "Neptune",
+      "bound_mas_cy": 100.0,
+      "ref": "Outer-planet ephemerides (~100 mas/cy)",
+      "violation_factor": 184.15294798018607,
+      "min_l_deg_au_required": 4189.508743927174
+    }
+  ],
+  "wide_binary_profile": [
+    {
+      "r_au": 500.0,
+      "F2_over_FN": 0.9494318234065102,
+      "V2_over_VN": 0.5487560416377327,
+      "attractive": true
+    },
+    {
+      "r_au": 736.4,
+      "F2_over_FN": 0.8664035788145994,
+      "V2_over_VN": 0.37484122156799465,
+      "attractive": true
+    },
+    {
+      "r_au": 1000.0,
+      "F2_over_FN": 0.7313789272169522,
+      "V2_over_VN": 0.21946679420056484,
+      "attractive": true
+    },
+    {
+      "r_au": 1500.0,
+      "F2_over_FN": 0.4134129191835705,
+      "V2_over_VN": 0.030803869519729462,
+      "attractive": true
+    },
+    {
+      "r_au": 2000.0,
+      "F2_over_FN": 0.11776704831816824,
+      "V2_over_VN": -0.050204180326635255,
+      "attractive": true
+    },
+    {
+      "r_au": 2261.0412871125513,
+      "F2_over_FN": 6.209573143749491e-18,
+      "V2_over_VN": -0.06442873897266387,
+      "attractive": true
+    },
+    {
+      "r_au": 3000.0,
+      "F2_over_FN": -0.1686436062069617,
+      "V2_over_VN": -0.05419598355503576,
+      "attractive": false
+    },
+    {
+      "r_au": 5000.0,
+      "F2_over_FN": -0.035078887504054176,
+      "V2_over_VN": 0.0007291938078290123,
+      "attractive": false
+    },
+    {
+      "r_au": 10000.0,
+      "F2_over_FN": -0.0008197225856100199,
+      "V2_over_VN": -6.650044574520449e-05,
+      "attractive": false
+    },
+    {
+      "r_au": 13000.0,
+      "F2_over_FN": 4.699145102738329e-05,
+      "V2_over_VN": 3.7768008376573043e-06,
+      "attractive": true
+    }
+  ],
+  "min_l_deg_wide_binary_20pct_au": 8413.62942941671,
+  "binary_pulsars": {
+    "hulse_taylor_a_au": 0.013034944888423468,
+    "hulse_taylor_static_dF_over_F": 1.3073041519553894e-15,
+    "double_pulsar_static_dF_over_F": 1.201498021400803e-16,
+    "hulse_taylor_E_GW_over_mg": 165.46455034714694,
+    "double_pulsar_E_GW_over_mg": 522.7098943330122,
+    "honest_verdict": "Static binary-pulsar shift is negligible (~1e-15), and E_GW/m_g ~ 165-523 so near-zone quadrupole dispersion shifts are tiny O((m_g/E_GW)^4) ~ 1e-11..1e-9 IF complex modes radiate; HOWEVER, D_2(k^2)=k^2/(k^4+m_g^4) has ZERO massless pole at k^2=0, so pure fakeon projection eliminates asymptotic physical gravitons altogether (incompatible with Hulse-Taylor/Double Pulsar orbital decay!)."
+  },
+  "lvk_gw_propagation": {
+    "mg_over_lvk_gwtc3_bound": 141.0437331897058,
+    "xi_40mpc_100hz": 24.264059709913646,
+    "xi_500mpc_100hz": 303.30074637392056
+  },
+  "vainshtein_collapse_p2": {
+    "sun_rV_q3_au": 0.22039105593516461,
+    "sun_rV_q5_dhk_au": 5.659235886974176,
+    "sun_rV_universal_max_au": 736.3826417956568,
+    "mw_rs_pc": 0.09570831683175683,
+    "mw_rV_q3_pc": 0.010684859911154476,
+    "mw_rV_q5_dhk_pc": 0.006891799961343446,
+    "mw_rV_universal_max_pc": 0.09570831683175683,
+    "solar_circle_pc": 8200.0
+  },
+  "general_p_scaling": [
+    {
+      "p": 1,
+      "L_deg_m": 73.16388741887017,
+      "L_deg_au": 4.890703796552778e-10,
+      "L_deg_pc": 2.371080110823136e-15,
+      "L_deg_mpc": 2.3710801108231358e-21,
+      "m_g_ev": 2.69705434417781e-09,
+      "clears_saturn_10au": false,
+      "clears_wide_binaries_10kau": false,
+      "clears_mw_disk_10kpc": false,
+      "clears_clusters_1mpc": false,
+      "clears_bao_100mpc": false,
+      "clears_lvk_mg_1.27e-23": false
+    },
+    {
+      "p": 2,
+      "L_deg_m": 110161275233071.08,
+      "L_deg_au": 736.3826417956568,
+      "L_deg_pc": 0.0035700837927411726,
+      "L_deg_mpc": 3.570083792741172e-09,
+      "m_g_ev": 1.7912554115092635e-21,
+      "clears_saturn_10au": true,
+      "clears_wide_binaries_10kau": false,
+      "clears_mw_disk_10kpc": false,
+      "clears_clusters_1mpc": false,
+      "clears_bao_100mpc": false,
+      "clears_lvk_mg_1.27e-23": false
+    },
+    {
+      "p": 3,
+      "L_deg_m": 1.2626210205257464e+18,
+      "L_deg_au": 8440100.214111848,
+      "L_deg_pc": 40.91876053736948,
+      "L_deg_mpc": 4.091876053736948e-05,
+      "m_g_ev": 1.562836173263094e-25,
+      "clears_saturn_10au": true,
+      "clears_wide_binaries_10kau": true,
+      "clears_mw_disk_10kpc": false,
+      "clears_clusters_1mpc": false,
+      "clears_bao_100mpc": false,
+      "clears_lvk_mg_1.27e-23": true
+    },
+    {
+      "p": 4,
+      "L_deg_m": 1.3517458522502772e+20,
+      "L_deg_au": 903586291.6531987,
+      "L_deg_pc": 4380.709962565021,
+      "L_deg_mpc": 0.004380709962565021,
+      "m_g_ev": 1.4597934964735124e-27,
+      "clears_saturn_10au": true,
+      "clears_wide_binaries_10kau": true,
+      "clears_mw_disk_10kpc": false,
+      "clears_clusters_1mpc": false,
+      "clears_bao_100mpc": false,
+      "clears_lvk_mg_1.27e-23": true
+    },
+    {
+      "p": 5,
+      "L_deg_m": 2.231866758450754e+21,
+      "L_deg_au": 14919107792.15893,
+      "L_deg_pc": 72329.87567586533,
+      "L_deg_mpc": 0.07232987567586532,
+      "m_g_ev": 8.841342327127724e-29,
+      "clears_saturn_10au": true,
+      "clears_wide_binaries_10kau": true,
+      "clears_mw_disk_10kpc": true,
+      "clears_clusters_1mpc": false,
+      "clears_bao_100mpc": false,
+      "clears_lvk_mg_1.27e-23": true
+    },
+    {
+      "p": 6,
+      "L_deg_m": 1.4471617527126134e+22,
+      "L_deg_au": 96736788160.22168,
+      "L_deg_pc": 468993.1836667045,
+      "L_deg_mpc": 0.4689931836667045,
+      "m_g_ev": 1.363544745638302e-29,
+      "clears_saturn_10au": true,
+      "clears_wide_binaries_10kau": true,
+      "clears_mw_disk_10kpc": true,
+      "clears_clusters_1mpc": false,
+      "clears_bao_100mpc": false,
+      "clears_lvk_mg_1.27e-23": true
+    },
+    {
+      "p": 7,
+      "L_deg_m": 5.500587589391066e+22,
+      "L_deg_au": 367691569649.5315,
+      "L_deg_pc": 1782619.0339473272,
+      "L_deg_mpc": 1.7826190339473271,
+      "m_g_ev": 3.587380024282911e-30,
+      "clears_saturn_10au": true,
+      "clears_wide_binaries_10kau": true,
+      "clears_mw_disk_10kpc": true,
+      "clears_clusters_1mpc": true,
+      "clears_bao_100mpc": false,
+      "clears_lvk_mg_1.27e-23": true
+    },
+    {
+      "p": 10,
+      "L_deg_m": 6.084357165737226e+23,
+      "L_deg_au": 4067141555736.88,
+      "L_deg_pc": 19718058.692303617,
+      "L_deg_mpc": 19.718058692303618,
+      "m_g_ev": 3.2431853526154787e-31,
+      "clears_saturn_10au": true,
+      "clears_wide_binaries_10kau": true,
+      "clears_mw_disk_10kpc": true,
+      "clears_clusters_1mpc": true,
+      "clears_bao_100mpc": false,
+      "clears_lvk_mg_1.27e-23": true
+    },
+    {
+      "p": 15,
+      "L_deg_m": 3.945149927413158e+24,
+      "L_deg_au": 26371698400204.29,
+      "L_deg_pc": 127853601.78513503,
+      "L_deg_mpc": 127.85360178513503,
+      "m_g_ev": 5.001761251932639e-32,
+      "clears_saturn_10au": true,
+      "clears_wide_binaries_10kau": true,
+      "clears_mw_disk_10kpc": true,
+      "clears_clusters_1mpc": true,
+      "clears_bao_100mpc": true,
+      "clears_lvk_mg_1.27e-23": true
+    },
+    {
+      "p": 20,
+      "L_deg_m": 1.004587843354174e+25,
+      "L_deg_au": 67152549608727.42,
+      "L_deg_pc": 325564747.7169787,
+      "L_deg_mpc": 325.56474771697873,
+      "m_g_ev": 1.9642580955504463e-32,
+      "clears_saturn_10au": true,
+      "clears_wide_binaries_10kau": true,
+      "clears_mw_disk_10kpc": true,
+      "clears_clusters_1mpc": true,
+      "clears_bao_100mpc": true,
+      "clears_lvk_mg_1.27e-23": true
+    }
+  ],
+  "p_min_thresholds_ae": {
+    "Saturn_linear_bound_14000_AU": 2.2347112207321933,
+    "Gaia_wide_binaries_10kAU": 2.2051450081476123,
+    "Milky_Way_disk_10kpc": 4.250212785881982,
+    "Galaxy_clusters_1Mpc": 6.528896422323849,
+    "LVK_GWTC3_m_g_bound_1.55e16m": 2.428654307097926,
+    "Cosmological_BAO_100Mpc": 14.074962604402954
+  },
+  "verdict": "SUPER-UNITARY p=2 (736.4 AU) IS DECISIVELY KILLED (AND p=3..4 KILLED BY MW/CLUSTERS/LVK); SURVIVING SUPER-UNITARY SPACE COLLAPSES TO EXTREME p >= 7..15 (OR p -> inf GLOBAL k=0 SEQUESTERING)"
+}

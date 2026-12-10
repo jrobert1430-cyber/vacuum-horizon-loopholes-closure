@@ -1,0 +1,8 @@
+name = "vacuum_horizon_loopholes_closure"
+defaultTargets = ["M7_Surviving_Doors", "QG_Loopholes_2_3_Closure"]
+
+[[lean_lib]]
+name = "M7_Surviving_Doors"
+
+[[lean_lib]]
+name = "QG_Loopholes_2_3_Closure"

@@ -1,0 +1,438 @@
+{
+  "metadata": {
+    "shard": "Shard 3A",
+    "protocol": "Alpoege B.6 Epistemic Hygiene",
+    "literature_note": "arXiv:1902.07718 (Banerjee et al., astro-ph.SR) and arXiv:2007.01850 (Cheng et al., hep-ph) are unrelated papers. Verified Well-Tempered papers: 1805.00470, 1812.05480, 2009.01720, 2009.01723; conformal self-tuning: 2003.04303, 2012.01838; DHOST post-GW170817: 1711.07403, 1711.06661, 1712.06556, 1809.03484; Fab Four: 1106.2000, 1810.08239.",
+    "ALL_CONTROLS_PASSED": true
+  },
+  "shared_anchors": {
+    "M_PL_RED_GEV": 2.4353232e+18,
+    "H0_KM_S_MPC": 67.4,
+    "OMEGA_LAMBDA": 0.6847,
+    "OMEGA_M": 0.3153,
+    "OMEGA_R": 9.152736657455246e-05,
+    "H0_GEV": 1.4377226629626767e-42,
+    "H0_YR_INV": 6.893079992407985e-11,
+    "RHO_CRIT_GEV4": 3.677771170395751e-47,
+    "RHO_LAMBDA_GEV4": 2.518169920369971e-47,
+    "RHO_LAMBDA_14_EV": 0.0022401198684895533,
+    "RHO_R_BBN_GEV4": 3.536608243723687e-12,
+    "QED_FLOORS_GEV4": {
+      "a_e": 129.42371494280846,
+      "Fan23": 7659.054631800626,
+      "a_mu": 236568.7405987632
+    },
+    "DELTA_RHO_EW_GEV4": 100000000.0,
+    "DELTA_RHO_QCD_GEV4": 0.0016000000000000003,
+    "H_EW_GEV": 3.5966312968445127e-14,
+    "H_QCD_GEV": 1.2980480902774328e-20,
+    "H_BBN_GEV": 4.458371399273955e-25
+  },
+  "part_1_fab_four": {
+    "symbolic_derivations": {
+      "george_GT": "2*VG(phi(t))",
+      "george_FT": "2*VG(phi(t))",
+      "john_GT": "-VJ(phi(t))*Derivative(phi(t), t)**2",
+      "john_FT": "VJ(phi(t))*Derivative(phi(t), t)**2",
+      "paul_GT": "-3*VP(phi(t))*Derivative(a(t), t)*Derivative(phi(t), t)**3/a(t)",
+      "paul_FT": "(-3*VP(phi(t))*Derivative(phi(t), (t, 2)) - Derivative(VP(phi(t)), phi(t))*Derivative(phi(t), t)**2)*Derivative(phi(t), t)**2",
+      "ringo_GT": "8*Derivative(VR(phi(t)), phi(t))*Derivative(a(t), t)*Derivative(phi(t), t)/a(t)",
+      "ringo_FT": "8*Derivative(VR(phi(t)), phi(t))*Derivative(phi(t), (t, 2)) + 8*Derivative(VR(phi(t)), (phi(t), 2))*Derivative(phi(t), t)**2",
+      "ringo_cT2_minus_1": "8*(-VRdot(t)*Derivative(a(t), t) + a(t)*Derivative(VRdot(t), t))/(Mpl**2*a(t) + 8*VRdot(t)*Derivative(a(t), t))",
+      "friedmann_all": "3*H*(5*H**2*VP(phi(t))*Derivative(phi(t), t)**3 - 8*H**2*Derivative(VR(phi(t)), phi(t))*Derivative(phi(t), t) - 2*H*VG(phi(t)) + 3*H*VJ(phi(t))*Derivative(phi(t), t)**2 - 2*Derivative(VG(phi(t)), phi(t))*Derivative(phi(t), t))",
+      "paul_friedmann": "15*H**3*VP(phi(t))*Derivative(phi(t), t)**3",
+      "ringo_friedmann": "-24*H**3*Derivative(VR(phi(t)), phi(t))*Derivative(phi(t), t)"
+    },
+    "symbolic_controls": {
+      "fab_four_bianchi_residual": "0",
+      "ringo_const_VR_GT_residual": "0",
+      "ringo_const_VR_FT_residual": "0",
+      "ringo_tuned_dVRdt_propto_a_cT2_minus_1_residual": "0",
+      "all_symbolic_zero": true
+    },
+    "experimental_kills": {
+      "john": {
+        "cT_at_OmegaL": 1.2615295599581866,
+        "abs_dcT_over_c": 0.2615295599581866,
+        "gw170817_violation_factor": 261529559958186.6,
+        "verdict": "KILLED_BY_GW170817"
+      },
+      "paul": {
+        "friedmann_coeff": 15.0,
+        "cT_on_dS_at_OmegaL": 1.3027947565409759,
+        "abs_dcT_over_c": 0.3027947565409759,
+        "gw170817_violation_factor": 302794756540975.9,
+        "verdict": "KILLED_BY_GW170817"
+      },
+      "ringo_generic": {
+        "cT_at_OmegaL": 1.780893769916455,
+        "abs_dcT_over_c": 0.7808937699164551,
+        "gw170817_violation_factor": 780893769916455.0,
+        "verdict": "KILLED_BY_GW170817"
+      },
+      "ringo_tuned_cT_eq_1": {
+        "condition": "dV_R/dt propto a(t)",
+        "rd_scaling": "rho_Ringo propto H^3 * a propto a^-5 (faster than radiation a^-4)",
+        "a_bbn": 1.6763761651026285e-10,
+        "rho_ringo_over_rho_rad_at_BBN_if_OmegaL_today": 35593683.194775365,
+        "bbn_violation_factor": 355936831.9477536,
+        "max_Omega_Ringo_today_allowed_by_BBN": 1.9236559370751043e-09,
+        "verdict": "KILLED_BY_BBN_AND_PHASE_TRANSITIONS"
+      },
+      "george": {
+        "cT_over_c": 1.0,
+        "pure_george_omega_BD": 0.0,
+        "pure_george_gamma_PPN": 0.5,
+        "pure_george_abs_gamma_minus_1": 0.5,
+        "cassini_violation_factor": 21739.130434782608,
+        "min_omega_BD_for_cassini": 43476.260869565216,
+        "dynamical_Hubble_dotG_over_G_yr_inv": 6.893079992407985e-11,
+        "llr_violation_factor_Hubble_running": 970.8563369588711,
+        "llr_violation_factor_QCD_tracking": 6.168647026432482e+46,
+        "llr_violation_factor_EW_tracking": 3.8554043915203004e+57,
+        "stabilized_extremum_2003_04303_status": "Passes Cassini & LLR today if G4'(phi_0)=0, but either shifts G_eff by O(1) since BBN (violating |Delta G/G|_BBN <= 0.10) or stays frozen at phi_0 through BBN/PTs (re-importing bare potential/extremum fine-tuning).",
+        "verdict": "KILLED_BY_CASSINI_LLR_BBN_OR_REIMPORTS_TUNING"
+      }
+    }
+  },
+  "part_2_dhost": {
+    "symbolic_derivations": {
+      "dhost_cT2": "f0/(-A1*X + f0)",
+      "cT_eq_1_condition": "A_1 = 0 and A_2 = -A_1 = 0",
+      "A4_Class_Ia_general_XD": "-(16*A1**3*X - 64*A1**2*X*fX - 12*A1**2*f0 + 16*A1*A3*X**2*fX - 12*A1*A3*X*f0 + 64*A1*X*fX**2 + 48*A1*f0*fX + A3**2*X**2*f0 - 8*A3*X*f0*fX + 8*A3*f0**2 - 48*f0*fX**2)/(8*(-A1*X + f0)**2)",
+      "A5_Class_Ia_general_XD": "-(2*A1 - A3*X - 4*fX)*(-2*A1**2 - 3*A1*A3*X + 4*A1*fX + 4*A3*f0)/(8*(-A1*X + f0)**2)",
+      "A4_Type_Ia_cT1_XD": "-(A3**2*X**2 - 8*A3*X*fX + 8*A3*f0 - 48*fX**2)/(8*f0)",
+      "A5_Type_Ia_cT1_XD": "A3*(A3*X + 4*fX)/(2*f0)",
+      "A4_Type_Ia_cT1_XH": "-(A3**2*XH**2 - 2*A3*G4X*XH + 2*A3*f0 - 3*G4X**2)/(2*f0)",
+      "A5_Type_Ia_cT1_XH": "-A3*(A3*XH + G4X)/f0",
+      "alpha_H_raw_XD": "-2*X*fX/f0",
+      "beta_1_eff_XD": "X*(A3*X + 4*fX)/(8*f0)",
+      "alpha_H_tilde_XD": "-X*(-A3*X + 4*fX)/(4*f0)",
+      "collapse_on_alphaH_eq_0_and_beta1_eq_0": {
+        "A3": "0",
+        "fX": "0"
+      }
+    },
+    "symbolic_controls": {
+      "class_Ia_cT1_hessian_det_residual": "0",
+      "unitary_dNt_sq_residual": "0",
+      "unitary_dNx_sq_residual": "0",
+      "vainshtein_pi4_cancellation_residual": "0",
+      "collapse_A4_residual": "0",
+      "collapse_A5_residual": "0",
+      "all_symbolic_zero": true
+    },
+    "experimental_bounds": {
+      "llr_abs_alpha_M_max": 0.0010300185124530567,
+      "strong_coupling_cutoff_Lambda_3_eV": 1.7138347632492166e-13,
+      "strong_coupling_length_m": 1151376.9277846469,
+      "gw_decay_abs_alpha_H_bound": 1e-10,
+      "upsilon_1_astrophysical_scale": "|Upsilon_1| <= O(10^-2 - 10^-1) in stars/white dwarfs/Earth-Moon vs O(1) self-tuning; vanishes identically when G_4X = A_3 = 0",
+      "surviving_sector": "Conformal Horndeski G_4(phi)R + K(phi,X) + G_3(phi,X) Box(phi), bounded by LLR (|alpha_M| <= 1.030e-3), Cassini, and BBN."
+    }
+  },
+  "part_3_well_tempered": {
+    "symbolic_derivations": {
+      "friedmann": "-3*H**2*Mpl**2 + 3*H*g3X*p**3 - k0 + kX*p**2 + rho_bare + sigma*phi(t)",
+      "raychaudhuri": "-3*H**2*Mpl**2 - 2*Hdot*Mpl**2 + g3X*p**2*pd - k0 + rho_bare + sigma*phi(t)",
+      "scalar_eom": "-9*H**2*g3X*p**2 - 6*H*g3X*p*pd - 3*H*g3XX*p**3*pd - 3*H*kX*p - 3*Hdot*g3X*p**2 - kX*pd - kXX*p**2*pd - sigma",
+      "pure_shift_tadpole_scalar_eom": "-18*H**2*beta - 6*Hdot*beta - sigma",
+      "Q_s": "Mpl**2*p**2*(12*H*Mpl**2*g3X*p + 6*H*Mpl**2*g3XX*p**3 + 2*Mpl**2*kX + 2*Mpl**2*kXX*p**2 + 3*g3X**2*p**4)/(-2*H*Mpl**2 + g3X*p**3)**2",
+      "c_s2": "-(-8*H*Mpl**2*g3X*p - 4*Mpl**2*g3X*pd - 2*Mpl**2*g3XX*p**2*pd - 2*Mpl**2*kX + g3X**2*p**4)/(12*H*Mpl**2*g3X*p + 6*H*Mpl**2*g3XX*p**3 + 2*Mpl**2*kX + 2*Mpl**2*kXX*p**2 + 3*g3X**2*p**4)",
+      "cs2_dS_c2neg_betapos": "-(6*alpha_b**2*u**4 + 18*alpha_b**2*u**3 + 18*alpha_b**2*u**2 + 6*alpha_b**2*u - u**2 - 8*u - 4)/(18*alpha_b**2*u*(u + 1)**3)",
+      "Q_s_dS_c2neg_betapos_over_Mpl2": "108*alpha_b**4*u**2*(u + 1)**2/(6*alpha_b**2*u**2 + 6*alpha_b**2*u - 1)**2"
+    },
+    "symbolic_controls": {
+      "kgb_bianchi_residual": "0",
+      "pure_tadpole_ddot_phi_coeff": "0",
+      "wt_degeneracy_residual": "0",
+      "all_symbolic_zero": true
+    },
+    "ode_controls": {
+      "de_sitter_invariance_10p10_rho_bare": [
+        {
+          "rho_bare": 0.01,
+          "phi_0": 0.05666666666666667,
+          "H_end_over_HdS_minus_1": 0.0,
+          "max_hamiltonian_residual": 4.547473508864641e-13
+        },
+        {
+          "rho_bare": 1.0,
+          "phi_0": 0.16666666666666666,
+          "H_end_over_HdS_minus_1": 0.0,
+          "max_hamiltonian_residual": 4.547473508864641e-13
+        },
+        {
+          "rho_bare": 10000.0,
+          "phi_0": 1111.1666666666667,
+          "H_end_over_HdS_minus_1": 0.0,
+          "max_hamiltonian_residual": 4.547473508864641e-13
+        },
+        {
+          "rho_bare": 100000000.0,
+          "phi_0": 11111111.166666666,
+          "H_end_over_HdS_minus_1": 0.0,
+          "max_hamiltonian_residual": 4.547473508864641e-13
+        }
+      ],
+      "gr_limit_convergence": [
+        {
+          "eps_coupling": 0.0001,
+          "rel_H_diff_from_GR": 3.0515897772396443e-10,
+          "max_hamiltonian_residual": 3.2563062368615218e-15
+        },
+        {
+          "eps_coupling": 1e-10,
+          "rel_H_diff_from_GR": 2.287059195028817e-14,
+          "max_hamiltonian_residual": 4.662935742322754e-14
+        }
+      ],
+      "de_sitter_invariance_passed": true,
+      "gr_limit_passed": true,
+      "pt_hamiltonian_constraint_passed": true
+    },
+    "phase_transition_bbn_results": {
+      "H0_over_H_QCD": 1.1076035423736813e-22,
+      "H0_over_H_EW": 3.997414648045953e-29,
+      "physical_QCD_drop": {
+        "h_dS_over_HPT": 1.1076035423736813e-22,
+        "beta_over_Mpl": 1.0,
+        "N_end": 0.7754299537864316,
+        "N_BBN_target": 5.682457295203753,
+        "crashed_before_BBN": true,
+        "H_end_over_HPT": 0.009999999999995818,
+        "rho_r_end": 1.559705169613743,
+        "rho_vac_plus_phi_over_rho_r_end": -0.9998076559558535,
+        "delta_H2_over_HRD2_end": -0.9998076559558535,
+        "Q_s_end_over_Mpl2": 1.9936863762734606e-19,
+        "cs2_end": -1.1076035423741446e-20,
+        "max_hamiltonian_residual": 1.0572778185363322e-12
+      },
+      "physical_QCD_positive": {
+        "h_dS_over_HPT": 1.1076035423736813e-22,
+        "beta_over_Mpl": 1.0,
+        "N_end": 5.682457295203753,
+        "N_BBN_target": 5.682457295203753,
+        "crashed_before_BBN": false,
+        "H_end_over_HPT": 0.7300889951871647,
+        "rho_r_end": 1.1275300743287234e-09,
+        "rho_vac_plus_phi_over_rho_r_end": 1418223653.5949624,
+        "delta_H2_over_HRD2_end": 1418223653.5949624,
+        "Q_s_end_over_Mpl2": 2.7307443194120866e-21,
+        "cs2_end": 4.0787030822940905e-16,
+        "max_hamiltonian_residual": 1.8731743701838654e-16
+      },
+      "physical_EW_drop": {
+        "h_dS_over_HPT": 3.997414648045953e-29,
+        "beta_over_Mpl": 1.0,
+        "N_end": 1.8555757642092285,
+        "N_BBN_target": 13.248123726727652,
+        "crashed_before_BBN": true,
+        "H_end_over_HPT": 0.010000000000000031,
+        "rho_r_end": 0.013317949939701685,
+        "rho_vac_plus_phi_over_rho_r_end": -0.9774740105377869,
+        "delta_H2_over_HRD2_end": -0.9774740105377869,
+        "Q_s_end_over_Mpl2": 7.195346366482679e-26,
+        "cs2_end": -2.6635329034415407e-14,
+        "max_hamiltonian_residual": 9.051461836995177e-12
+      },
+      "physical_EW_positive": {
+        "h_dS_over_HPT": 3.997414648045953e-29,
+        "beta_over_Mpl": 1.0,
+        "N_end": 13.248123726727652,
+        "N_BBN_target": 13.248123726727652,
+        "crashed_before_BBN": false,
+        "H_end_over_HPT": 0.065873490176245,
+        "rho_r_end": 2.133823753243433e-22,
+        "rho_vac_plus_phi_over_rho_r_end": 6.1007616511026864e+19,
+        "delta_H2_over_HRD2_end": 6.100761651102686e+19,
+        "Q_s_end_over_Mpl2": 1.0922977281500514e-26,
+        "cs2_end": 5.771322543502486e-17,
+        "max_hamiltonian_residual": 3.5699354720788073e-13
+      },
+      "dimensionless_timescale_scan": [
+        {
+          "h_dS_over_HPT": 1e-05,
+          "vacuum_drop": {
+            "h_dS_over_HPT": 1e-05,
+            "beta_over_Mpl": 1.0,
+            "N_end": 1.527213543760334,
+            "N_BBN_target": 3.0,
+            "crashed_before_BBN": true,
+            "H_end_over_HPT": 0.010000000000000233,
+            "rho_r_end": 0.050236389282870574,
+            "rho_vac_plus_phi_over_rho_r_end": -0.9940282332332688,
+            "delta_H2_over_HRD2_end": -0.9940282332332688,
+            "Q_s_end_over_Mpl2": 0.01801786023991556,
+            "cs2_end": 0.11103476255970338,
+            "max_hamiltonian_residual": 1.5726352511901513e-12
+          },
+          "positive_residual": {
+            "h_dS_over_HPT": 1e-05,
+            "beta_over_Mpl": 1.0,
+            "N_end": 3.0,
+            "N_BBN_target": 3.0,
+            "crashed_before_BBN": false,
+            "H_end_over_HPT": 0.12918979372406567,
+            "rho_r_end": 0.0001335556194556374,
+            "rho_vac_plus_phi_over_rho_r_end": 373.9000499678071,
+            "delta_H2_over_HRD2_end": 373.90004996780726,
+            "Q_s_end_over_Mpl2": 0.0013934068339351577,
+            "cs2_end": 2.5930329217707235e-05,
+            "max_hamiltonian_residual": 1.0087600366060482e-13
+          }
+        },
+        {
+          "h_dS_over_HPT": 0.01,
+          "vacuum_drop": {
+            "h_dS_over_HPT": 0.01,
+            "beta_over_Mpl": 1.0,
+            "N_end": 3.0,
+            "N_BBN_target": 3.0,
+            "crashed_before_BBN": false,
+            "H_end_over_HPT": 0.011912685806657495,
+            "rho_r_end": 0.0001388439591192779,
+            "rho_vac_plus_phi_over_rho_r_end": 2.066292923977167,
+            "delta_H2_over_HRD2_end": 2.0662929239771657,
+            "Q_s_end_over_Mpl2": 7.730730272054183,
+            "cs2_end": -2.012352873661365,
+            "max_hamiltonian_residual": 2.130188855458476e-11
+          },
+          "positive_residual": {
+            "h_dS_over_HPT": 0.01,
+            "beta_over_Mpl": 1.0,
+            "N_end": 3.0,
+            "N_BBN_target": 3.0,
+            "crashed_before_BBN": false,
+            "H_end_over_HPT": 0.13566531819588748,
+            "rho_r_end": 0.00013355561945563738,
+            "rho_vac_plus_phi_over_rho_r_end": 412.42502777964205,
+            "delta_H2_over_HRD2_end": 412.42502777964205,
+            "Q_s_end_over_Mpl2": 1.5257584200791154,
+            "cs2_end": 0.018269493872730136,
+            "max_hamiltonian_residual": 2.6511660337520774e-14
+          }
+        },
+        {
+          "h_dS_over_HPT": 0.1,
+          "vacuum_drop": {
+            "h_dS_over_HPT": 0.1,
+            "beta_over_Mpl": 1.0,
+            "N_end": 3.0,
+            "N_BBN_target": 3.0,
+            "crashed_before_BBN": false,
+            "H_end_over_HPT": 0.5616355586994548,
+            "rho_r_end": 0.00013884395911927989,
+            "rho_vac_plus_phi_over_rho_r_end": 6814.590021989962,
+            "delta_H2_over_HRD2_end": 6814.590021989963,
+            "Q_s_end_over_Mpl2": 6.257586641702546,
+            "cs2_end": 0.005686911772594595,
+            "max_hamiltonian_residual": 1.7135161632246729e-15
+          },
+          "positive_residual": {
+            "h_dS_over_HPT": 0.1,
+            "beta_over_Mpl": 1.0,
+            "N_end": 3.0,
+            "N_BBN_target": 3.0,
+            "crashed_before_BBN": false,
+            "H_end_over_HPT": 0.5814151612920964,
+            "rho_r_end": 0.0001335556194556378,
+            "rho_vac_plus_phi_over_rho_r_end": 7592.321594961415,
+            "delta_H2_over_HRD2_end": 7592.321594961414,
+            "Q_s_end_over_Mpl2": 5.774043566754155,
+            "cs2_end": 0.008347566733903182,
+            "max_hamiltonian_residual": 1.701499889533768e-14
+          }
+        },
+        {
+          "h_dS_over_HPT": 0.3,
+          "vacuum_drop": {
+            "h_dS_over_HPT": 0.3,
+            "beta_over_Mpl": 1.0,
+            "N_end": 3.0,
+            "N_BBN_target": 3.0,
+            "crashed_before_BBN": false,
+            "H_end_over_HPT": 1.7947813753144148,
+            "rho_r_end": 0.00013884395911927964,
+            "rho_vac_plus_phi_over_rho_r_end": 69600.30362765361,
+            "delta_H2_over_HRD2_end": 69600.30362765361,
+            "Q_s_end_over_Mpl2": 5.4148697804187185,
+            "cs2_end": 0.010224590252446809,
+            "max_hamiltonian_residual": 1.9516961032276927e-15
+          },
+          "positive_residual": {
+            "h_dS_over_HPT": 0.3,
+            "beta_over_Mpl": 1.0,
+            "N_end": 3.0,
+            "N_BBN_target": 3.0,
+            "crashed_before_BBN": false,
+            "H_end_over_HPT": 1.8009592607193792,
+            "rho_r_end": 0.00013355561945563847,
+            "rho_vac_plus_phi_over_rho_r_end": 72855.25880792455,
+            "delta_H2_over_HRD2_end": 72855.25880792452,
+            "Q_s_end_over_Mpl2": 5.37450446245638,
+            "cs2_end": 0.010439132426727053,
+            "max_hamiltonian_residual": 5.29724697586038e-15
+          }
+        }
+      ],
+      "bbn_unabsorbed_ratios": {
+        "QCD_over_rho_r_BBN": 452410866.49601984,
+        "EW_over_rho_r_BBN": 2.8275679156001235e+19,
+        "QED_a_e_over_rho_r_BBN": 36595434389006.15,
+        "QED_Fan23_over_rho_r_BBN": 2165649714070797.0,
+        "QED_a_mu_over_rho_r_BBN": 6.689141807509912e+16,
+        "EW_over_rho_Lambda": 3.971137896258722e+54,
+        "QCD_over_rho_Lambda": 6.353820634013957e+43
+      },
+      "alpha_beta_required_for_fast_relax_QCD": 1.0445379440946601e+32,
+      "alpha_beta_required_for_fast_relax_EW": 4.346771368735426e+40,
+      "beta_stability_scan": [
+        {
+          "alpha_beta": 0.1,
+          "cs2_dS_at_u1": 8.694444444444441,
+          "max_cs2_dS_over_u": 22199.67224992237,
+          "healthy_subluminal_fraction": 0.0465
+        },
+        {
+          "alpha_beta": 0.5,
+          "cs2_dS_at_u1": 0.027777777777777776,
+          "max_cs2_dS_over_u": 887.666889996895,
+          "healthy_subluminal_fraction": 0.064
+        },
+        {
+          "alpha_beta": 1.0,
+          "cs2_dS_at_u1": -0.24305555555555555,
+          "max_cs2_dS_over_u": 221.6667224992237,
+          "healthy_subluminal_fraction": 0.0795
+        },
+        {
+          "alpha_beta": 10.0,
+          "cs2_dS_at_u1": -0.33243055555555556,
+          "max_cs2_dS_over_u": 1.886667224992237,
+          "healthy_subluminal_fraction": 0.1
+        },
+        {
+          "alpha_beta": 1000.0,
+          "cs2_dS_at_u1": -0.33333324305555556,
+          "max_cs2_dS_over_u": -0.33311133327750087,
+          "healthy_subluminal_fraction": 0.0
+        }
+      ]
+    },
+    "epistemic_surviving_window": "In pure de Sitter (post-phase-transition, with all phase transitions either completed or absorbed/tuned by an independent UV-complete sector so post-PT |rho_vac| <= 0.1*rho_r(1 MeV)), full dynamical well-tempered KGB (e.g. K = c_2 X - sigma*phi, G_3 = mu*sqrt(X) + beta*ln X, sigma = -18 H_dS^2 beta) achieves exact invariance of H_dS across arbitrary constant rho_bare, passes GW170817 (G_4 = M_Pl^2/2 => c_T = 1, alpha_H = alpha_M = 0), and has a narrow transient stability window (Q_s > 0, 0 < c_s^2 <= 1) for c_2 < 0, alpha_beta = beta/M_Pl < ~0.5, before u = p/(6 H_dS beta) evolves into the late-time gradient-instability regime c_s^2 -> -1/3 unless multi-term Fugue/potential completions (2009.01723) stabilize u. It CANNOT dynamically relax EW/QCD phase-transition jumps between T_PT and BBN without either locking H >> H_0 or triggering catastrophic gradient instability (alpha_beta >= 10^33) and Lambda_3 ~ 1.71e-13 eV EFT breakdown."
+  },
+  "epistemic_audit": {
+    "control_object_result": {
+      "sympy_fab_four_bianchi_and_ringo_cT2": true,
+      "sympy_dhost_degeneracy_and_vainshtein_pi4": true,
+      "sympy_kgb_bianchi_pure_tadpole_and_wt_degeneracy": true,
+      "ode_wt_de_sitter_invariance_1e10": true,
+      "ode_wt_gr_limit_convergence": true,
+      "ode_hamiltonian_constraint_all_trajectories": true,
+      "ALL_CONTROLS_PASSED": true
+    },
+    "first_unjustified_step": "Claiming late-time self-tuning (Fab Four, DHOST, or Well-Tempered KGB) solves the physical Cosmological Constant Problem without pre-tuning UV/phase-transition vacuum jumps: broken explicitly at (i) GW170817 c_T=1 for John/Paul/generic-Ringo (~10^15x), (ii) BBN a^-5 scaling for tuned c_T=1 Ringo (~3.56e7x over rho_rad at BBN), (iii) Cassini/LLR/BBN for George & conformal G_4(phi) (21,739x Cassini; 971x LLR for H_0 running), (iv) GW decay alpha_H=0 & beta_1=0 + LLR |alpha_M|<=1.030e-3 + Lambda_3~1.71e-13 eV + Upsilon_1 for DHOST, and (v) finite-duration phase transitions before BBN (tau_relax ~ H_0^-1 >> H_PT^-1 fails to absorb Delta_rho_QCD/EW, giving ~4.5e8x / ~2.8e19x over rho_r(1 MeV), while tau_relax ~ H_PT^-1 either locks H at H_PT or breaks gradient stability c_s^2 -> -1/3 for alpha_beta >= 1).",
+    "vacuous_dual_check": "Checked dual/complementary loophole branches: (1) Tuned c_T=1 Ringo (dV_R/dt propto a): non-vacuous tensor speed, but dual/early-universe RD scaling rho_Ringo propto a^-5 destroys BBN (rho_Ringo/rho_rad ~ 3.56e7 at BBN) unless today's Omega_Ringo <= 1.92e-9. (2) Conformal George extremum G_4'(phi_0)=0 (2003.04303): passes Cassini/LLR today, but dual constraint at BBN/PTs forces either |Delta G/G|_BBN violation or re-imported tuning at phi_0. (3) Type Ia DHOST alpha_H + 2*beta_1 = 0 line: still triggers cubic h*pi*pi vertex for c_s != 1 and non-zero Vainshtein breaking in Psi' / Phi' (Upsilon_2, Upsilon_3, -2*A_3*p^2*r*pi'^2). (4) Well-Tempered KGB pure de Sitter post-PT regime: non-vacuous exact invariance of H_dS across 10^10 rho_bare IS verified, proving the mechanism works mathematically in asymptotic de Sitter precisely when and only when the post-PT bare vacuum is already fine-tuned or UV-absorbed before BBN."
+  }
+}

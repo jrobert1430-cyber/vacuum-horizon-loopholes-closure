@@ -1,0 +1,131 @@
+{
+  "ALL_CONTROLS_PASSED": true,
+  "theorem_b1_fock_vacuum_rigidity": {
+    "max_err_for_all_Nmax_ge_1": 0.0,
+    "keep_N_eq_0_vac_energy": 0.0,
+    "details": {
+      "keep_N_le_1": {
+        "E_vac": 0.8660254037844386,
+        "exact_half_omega": 0.8660254037844386,
+        "E_vac_err": 0.0,
+        "commutator_im_00": 1.0
+      },
+      "keep_N_le_2": {
+        "E_vac": 0.8660254037844386,
+        "exact_half_omega": 0.8660254037844386,
+        "E_vac_err": 0.0,
+        "commutator_im_00": 1.0
+      },
+      "keep_N_le_3": {
+        "E_vac": 0.8660254037844386,
+        "exact_half_omega": 0.8660254037844386,
+        "E_vac_err": 0.0,
+        "commutator_im_00": 1.0
+      },
+      "keep_N_le_4": {
+        "E_vac": 0.8660254037844386,
+        "exact_half_omega": 0.8660254037844386,
+        "E_vac_err": 0.0,
+        "commutator_im_00": 1.0
+      },
+      "keep_N_le_5": {
+        "E_vac": 0.8660254037844386,
+        "exact_half_omega": 0.8660254037844386,
+        "E_vac_err": 0.0,
+        "commutator_im_00": 1.0
+      },
+      "keep_N_le_6": {
+        "E_vac": 0.8660254037844386,
+        "exact_half_omega": 0.8660254037844386,
+        "E_vac_err": 0.0,
+        "commutator_im_00": 1.0
+      },
+      "keep_N_le_7": {
+        "E_vac": 0.8660254037844386,
+        "exact_half_omega": 0.8660254037844386,
+        "E_vac_err": 0.0,
+        "commutator_im_00": 1.0
+      },
+      "keep_N_eq_0_control": {
+        "E_vac": 0.0,
+        "exact_expected": 0.0
+      }
+    }
+  },
+  "theorem_b2_unrestricted_momentum_np": {
+    "schwinger_sum_rule_err": 0.0,
+    "massive_photon_max_rel_err": 1.8094305445462247e-31,
+    "blum_identity_max_rel_err": 1.3270341517371843e-30,
+    "monotone_ratio_everywhere_ok": true,
+    "highs_4000bin_lp_rel_gap_amu": 2.8998669357291077e-05,
+    "channels": {
+      "a_e_1e-12": {
+        "Lambda_4D_GeV": 0.09433082423742012,
+        "rho_2pol_O4_T00_quarter_GeV": 0.01881627706671156,
+        "rho_2pol_eff_quarter_GeV": 0.022376450565595916,
+        "rho_2pol_3D_quarter_GeV": 0.03164507986763686,
+        "rho_2pol_O4_T00_over_rho_Lambda": 4.9779400667216955e+39,
+        "rho_2pol_eff_over_rho_Lambda": 9.955880133443391e+39,
+        "rho_2pol_3D_over_rho_Lambda": 3.9823520533773564e+40,
+        "exact_delta_a_check": 1e-12
+      },
+      "a_e_Fan23_1.3e-13": {
+        "Lambda_4D_GeV": 0.157099911399721,
+        "rho_2pol_O4_T00_quarter_GeV": 0.03133689845233386,
+        "rho_2pol_eff_quarter_GeV": 0.03726606260163318,
+        "rho_2pol_3D_quarter_GeV": 0.052702171147474434,
+        "rho_2pol_O4_T00_over_rho_Lambda": 3.8294720765593906e+40,
+        "rho_2pol_eff_over_rho_Lambda": 7.658944153118781e+40,
+        "rho_2pol_3D_over_rho_Lambda": 3.0635776612475125e+41,
+        "exact_delta_a_check": 1.3e-13
+      },
+      "a_mu_1e-9": {
+        "Lambda_4D_GeV": 3.465350118809336,
+        "rho_2pol_O4_T00_quarter_GeV": 0.6912373393935861,
+        "rho_2pol_eff_quarter_GeV": 0.8220243621624033,
+        "rho_2pol_3D_quarter_GeV": 1.1625180015711636,
+        "rho_2pol_O4_T00_over_rho_Lambda": 9.06616514476015e+45,
+        "rho_2pol_eff_over_rho_Lambda": 1.81323302895203e+46,
+        "rho_2pol_3D_over_rho_Lambda": 7.25293211580812e+46,
+        "exact_delta_a_check": 1e-09
+      }
+    }
+  },
+  "theorem_b3_2loop_optical_theorem": {
+    "closed_form_kernel_max_rel_err": 5.342334521563777e-32,
+    "ae_VP_coeff_exact": 0.01568742185910268,
+    "ae_VP_coeff_num": 0.01568742185910268,
+    "ae_VP_rel_err": 1.4928716990013022e-29,
+    "ae_VP_total": 8.46413318962002e-08,
+    "amu_VP_coeff_num": 1.0942583098061225,
+    "amu_VP_asymp_rel_diff": 1.230422670586375e-06,
+    "amu_VP_total": 5.9040600560335085e-06,
+    "Lambda2_ae_1e-12_GeV": 0.3956469674288696,
+    "Lambda2_Fan23_1.3e-13_GeV": 1.0973408873745178,
+    "Lambda2_amu_1e-9_GeV": 2.5711186659528176,
+    "da_checks": {
+      "ae": 1e-12,
+      "fan23": 1.3e-13,
+      "amu": 1e-09
+    },
+    "direct_collider_unitarity_GeV": {
+      "LEP2_ee_mumu": 209.0,
+      "LHC_DrellYan_ee_mumu": 3000.0
+    }
+  },
+  "theorem_b4_qec_local_energy_rigidity": {
+    "ame5_rank": 1,
+    "ame5_max_2body_rdm_err": 0.0,
+    "E_loc_ame5_code_state": 15.0,
+    "E_loc_reference_maxmix": 15.0,
+    "energy_lock_abs_err": 0.0,
+    "product_state_control_E_loc": 5.999999999999998,
+    "product_state_shift_from_ref": -9.000000000000002,
+    "holder_perturbation_eps": 0.05,
+    "holder_actual_shift": 0.4499999999999993,
+    "holder_upper_bound": 2.5869316876853,
+    "holder_bound_satisfied": true,
+    "rho_par6_max_2body_rdm_err": 0.0,
+    "rho_par6_energy_lock_abs_err": 3.552713678800501e-15
+  }
+}

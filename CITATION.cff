@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "AI-generated research artifact (heuristic guidance & curation: Josh Roberts; no human authorship of derivations, Lean proofs, code, or prose). If you reference this artifact, please cite it as below."
+title: "Systematic Closure and Exact Boundary Atlas of the Four Surviving Loopholes to the Vacuum-Energy and Horizon Dual No-Go Theorem"
+type: software
+version: "1.0.0"
+repository-code: "https://github.com/jrobert1430-cyber/vacuum-horizon-loopholes-closure"
+date-released: "2026-12-10"
+license: Apache-2.0
+authors:
+  - name: "Autonomous AI Research Agents (Heuristic Guidance & Curation: Josh Roberts)"
+keywords:
+  - cosmological constant
+  - vacuum energy sequestering
+  - fakeon gravity
+  - lee-wick gravity
+  - horndeski self-tuning
+  - dhost gravity
+  - well-tempered cosmology
+  - bousso-polchinski flux landscape
+  - cohen-kaplan-nelson bound
+  - lean 4 formal verification
+abstract: >-
+  Companion systematic closure and exact surviving-boundary atlas for all four loophole
+  classes left open by the vacuum-horizon dual no-go theorem (DOI-66,
+  10.5281/zenodo.25069395): (1) global Kaloper-Padilla and local 4-form sequestering,
+  (2) super-unitary all-integer p >= 2 Lee-Wick / fakeon degravitation, (3A) time-dependent
+  scalar self-tuning (Fab Four, DHOST Type Ia, Well-Tempered Cosmology), (3B) Bousso-Polchinski
+  discrete flux landscapes with Denef-Douglas complexity and Coleman-De Luccia stability, and
+  (4) multi-particle and QEC-entangled Fock-space Cohen-Kaplan-Nelson bounds. Backed by two
+  zero-Mathlib Lean 4.36.0 formal proof archives (M7_Surviving_Doors.lean, 843 LOC, 20/20
+  theorems; QG_Loopholes_2_3_Closure.lean, 776 LOC, 16/16 theorems; 0 sorry, 0 warnings),
+  six independent Python/SymPy/SciPy/mpmath verification suites, and a journal-ready LaTeX
+  manuscript.

@@ -1,0 +1,187 @@
+{
+  "ALL_CONTROLS_PASSED": true,
+  "anchors": {
+    "M_Pl_red_GeV": 2.4353232e+18,
+    "H0_GeV": 1.4377226629626764e-42,
+    "rho_Lambda_quarter_meV": 2.240119868489553,
+    "T0_eV": 0.00023486541805581,
+    "Omega_r_today": 9.153705905181574e-05
+  },
+  "global_kp_controls": {
+    "eds_avg_rhom_over_rhom0": 3.0,
+    "eds_quad_err": 0.0,
+    "eds_global_kp_residual_over_rhoL": -0.3453702351394771,
+    "lcdm_t0_Gyr": 13.792534354033428,
+    "lcdm_avg_rhom_over_rhom0": 3.54844755410764,
+    "lcdm_quad_rel_err": 1.5064417153344906e-51,
+    "lcdm_today_global_kp_residual_over_rhoL": -0.40850938871408604,
+    "future_ds_avg_decay_rhom_over_rhom0": {
+      "N_5": 5.249825324041486e-06,
+      "N_10": 3.0095753595223097e-12,
+      "N_50": 1.0917751638611985e-63
+    },
+    "global_kp_sign_theorem_ok": true,
+    "V4_today_H0_units": 0.26792855509540275,
+    "V4_today_LCDM_rad_H0_units": 0.26791012041715206,
+    "Omega_r_today": 9.153705905181574e-05
+  },
+  "phase_transition_shifts": {
+    "EW_160GeV": {
+      "epoch_model": "radiation_domination_exact",
+      "T_PT_GeV": 160.0,
+      "a_PT": 4.874518109831049e-16,
+      "Delta_V_GeV4": 655360000.0,
+      "V4_PT_over_V4_today": 3.4560917067738235e-75,
+      "delta_rho_late_over_rho_Lambda": -8.994564833093237e-20,
+      "quad_rel_err": 1.5984610878483388e-51
+    },
+    "QCD_150MeV": {
+      "epoch_model": "radiation_domination_exact",
+      "T_PT_GeV": 0.15,
+      "a_PT": 9.54596871204472e-13,
+      "Delta_V_GeV4": 0.00050625,
+      "V4_PT_over_V4_today": 7.346780292111982e-59,
+      "delta_rho_late_over_rho_Lambda": -1.4769883051955642e-15,
+      "quad_rel_err": 0.0
+    },
+    "Dark_1keV": {
+      "epoch_model": "exact_LCDM_plus_radiation",
+      "T_PT_GeV": 1e-06,
+      "a_PT": 2.3486541805581e-07,
+      "z_PT": 4257756.520361616,
+      "Delta_V_GeV4": 1e-24,
+      "V4_PT_over_V4_today": 5.574314065212032e-32,
+      "delta_rho_late_over_rho_Lambda": -2.2136369830011523e-09,
+      "quad_rel_err": 0.0
+    },
+    "Dark_1eV": {
+      "epoch_model": "exact_LCDM_plus_radiation",
+      "T_PT_GeV": 1e-09,
+      "a_PT": 0.00023486541805581,
+      "z_PT": 4256.757520361616,
+      "Delta_V_GeV4": 1e-36,
+      "V4_PT_over_V4_today": 4.3177377814839377e-17,
+      "delta_rho_late_over_rho_Lambda": -1.7146332130158935e-06,
+      "quad_rel_err": 0.0
+    },
+    "Dark_2meV": {
+      "epoch_model": "exact_LCDM_plus_radiation",
+      "T_PT_GeV": 2.24e-12,
+      "a_PT": 0.10485063306062946,
+      "z_PT": 8.537376845610021,
+      "Delta_V_GeV4": 2.517630976e-47,
+      "V4_PT_over_V4_today": 5.76646759868184e-05,
+      "delta_rho_late_over_rho_Lambda": -5.765233446362815e-05,
+      "quad_rel_err": 0.0
+    },
+    "Inflation_GUT_1e15GeV": {
+      "T_reh_GeV": 1000000000000000.0,
+      "H_inf_GeV": 1404934100329.8877,
+      "Delta_V_GeV4": 3.5119342327209634e+61,
+      "V4_inf_over_V4_today": 6.039958029203448e-139,
+      "N60_vs_Ninf_rel_diff": 0.0,
+      "delta_rho_late_over_rho_Lambda": -8.423552038871535e-31,
+      "eternal_inflation_f_false_kill": 7.170321975018739e-109
+    },
+    "Inflation_EW_1e2GeV": {
+      "T_reh_GeV": 100.0,
+      "H_inf_GeV": 1.4049341003298879e-14,
+      "Delta_V_GeV4": 3511934232.7209635,
+      "V4_inf_over_V4_today": 6.0399580292034475e-74,
+      "N60_vs_Ninf_rel_diff": 0.0,
+      "delta_rho_late_over_rho_Lambda": -8.423552038871536e-18,
+      "eternal_inflation_f_false_kill": 7.170321975018739e-57
+    },
+    "Inflation_Low_10MeV": {
+      "T_reh_GeV": 0.01,
+      "H_inf_GeV": 4.458371399273955e-23,
+      "Delta_V_GeV4": 3.5366082437236866e-08,
+      "V4_inf_over_V4_today": 1.890048940970558e-52,
+      "N60_vs_Ninf_rel_diff": 0.0,
+      "delta_rho_late_over_rho_Lambda": -2.6544525894009695e-13,
+      "eternal_inflation_f_false_kill": 7.120296472867445e-40
+    }
+  },
+  "local_4form_product_tuning_invariant": {
+    "QED_ae_3.3729GeV": {
+      "rho_SM_over_rho_Lambda": 5.139594190839731e+48,
+      "linear_regime_max_eps_times_rflux": 1.945678905510272e-49,
+      "linear_regime_rflux_if_eps1_mu_ge_rhoSM": 3.891357811020544e-49,
+      "linear_regime_eps_max_if_mu_eq_rhoL": 9.72839452755136e-50,
+      "mu_cancellation_rel_err": 2.3497965425749757e-51,
+      "nonlinear_seesaw_mu_keV": 3.268849009016658,
+      "nonlinear_seesaw_x0_trans_cutoff": 1.133533655305361e+24,
+      "nonlinear_seesaw_sigma_prime": 2.267067310610722e+24,
+      "nonlinear_seesaw_match_rel_err": 0.0,
+      "nonlinear_seesaw_linearized_sensitivity": 1.0,
+      "nonlinear_seesaw_sens_deficit_from_1": 4.410985043627185e-25,
+      "nonlinear_seesaw_exact_shift_at_plus_rhoSM": 0.5
+    },
+    "QED_Fan23_9.355GeV": {
+      "rho_SM_over_rho_Lambda": 3.0415162097859368e+50,
+      "linear_regime_max_eps_times_rflux": 3.287833866485888e-51,
+      "linear_regime_rflux_if_eps1_mu_ge_rhoSM": 6.575667732971776e-51,
+      "linear_regime_eps_max_if_mu_eq_rhoL": 1.643916933242944e-51,
+      "mu_cancellation_rel_err": 1.60321329655538e-51,
+      "nonlinear_seesaw_mu_keV": 5.443961232274419,
+      "nonlinear_seesaw_x0_trans_cutoff": 8.719971630954335e+24,
+      "nonlinear_seesaw_sigma_prime": 1.743994326190867e+25,
+      "nonlinear_seesaw_match_rel_err": 0.0,
+      "nonlinear_seesaw_linearized_sensitivity": 1.0,
+      "nonlinear_seesaw_sens_deficit_from_1": 5.733963608609569e-26,
+      "nonlinear_seesaw_exact_shift_at_plus_rhoSM": 0.5
+    },
+    "QED_amu_22.0541GeV": {
+      "rho_SM_over_rho_Lambda": 9.394470908619485e+51,
+      "linear_regime_max_eps_times_rflux": 1.0644559014840248e-52,
+      "linear_regime_rflux_if_eps1_mu_ge_rhoSM": 2.1289118029680497e-52,
+      "linear_regime_eps_max_if_mu_eq_rhoL": 5.322279507420124e-53,
+      "mu_cancellation_rel_err": 2.0972191008437907e-51,
+      "nonlinear_seesaw_mu_keV": 8.358681894489182,
+      "nonlinear_seesaw_x0_trans_cutoff": 4.846253942123619e+25,
+      "nonlinear_seesaw_sigma_prime": 9.692507884247237e+25,
+      "nonlinear_seesaw_match_rel_err": 2.3239477987670733e-51,
+      "nonlinear_seesaw_linearized_sensitivity": 1.0,
+      "nonlinear_seesaw_sens_deficit_from_1": 1.0317247217567411e-26,
+      "nonlinear_seesaw_exact_shift_at_plus_rhoSM": 0.5
+    },
+    "EW_100GeV": {
+      "rho_SM_over_rho_Lambda": 3.9711378962587236e+54,
+      "linear_regime_max_eps_times_rflux": 2.51816992036997e-55,
+      "linear_regime_rflux_if_eps1_mu_ge_rhoSM": 5.03633984073994e-55,
+      "linear_regime_eps_max_if_mu_eq_rhoL": 1.259084960184985e-55,
+      "mu_cancellation_rel_err": 2.555207627088837e-51,
+      "nonlinear_seesaw_mu_keV": 17.798898559628235,
+      "nonlinear_seesaw_x0_trans_cutoff": 9.963857054698652e+26,
+      "nonlinear_seesaw_sigma_prime": 1.9927714109397304e+27,
+      "nonlinear_seesaw_match_rel_err": 0.0,
+      "nonlinear_seesaw_linearized_sensitivity": 1.0,
+      "nonlinear_seesaw_sens_deficit_from_1": 5.0181370252016535e-28,
+      "nonlinear_seesaw_exact_shift_at_plus_rhoSM": 0.5
+    },
+    "M_Pl_red": {
+      "rho_SM_over_rho_Lambda": 1.3968230476873167e+120,
+      "linear_regime_max_eps_times_rflux": 7.159102949050517e-121,
+      "linear_regime_rflux_if_eps1_mu_ge_rhoSM": 1.4318205898101034e-120,
+      "linear_regime_eps_max_if_mu_eq_rhoL": 3.5795514745252585e-121,
+      "mu_cancellation_rel_err": 3.701210797702545e-51,
+      "nonlinear_seesaw_mu_keV": 2777611048.2018743,
+      "nonlinear_seesaw_x0_trans_cutoff": 5.9093634337534965e+59,
+      "nonlinear_seesaw_sigma_prime": 1.1818726867506993e+60,
+      "nonlinear_seesaw_match_rel_err": 0.0,
+      "nonlinear_seesaw_linearized_sensitivity": 1.0,
+      "nonlinear_seesaw_sens_deficit_from_1": 8.461148237119189e-61,
+      "nonlinear_seesaw_exact_shift_at_plus_rhoSM": 0.5
+    }
+  },
+  "desi_dr2_rigidity": {
+    "local_4form_w0": -1.0,
+    "local_4form_wa": 0.0,
+    "desi_dr2_arXiv": "2503.14738",
+    "desi_dr2_cmb_sigma": 3.1,
+    "desi_dr2_cmb_pantheon_plus_sigma": 2.8,
+    "desi_dr2_cmb_union3_sigma": 3.8,
+    "desi_dr2_cmb_desy5_sigma": 4.2,
+    "implication": "Local 4-form residual Delta_Lambda is strictly constant (w == -1, wa == 0) in BOTH linear and nonlinear see-saw branches. It cannot generate DESI DR2 dynamical w(z) without adding an independent quintessence/scalar sector, which re-introduces a light-scalar mass hierarchy m_phi <= H0 ~ 1.4e-33 eV."
+  }
+}
