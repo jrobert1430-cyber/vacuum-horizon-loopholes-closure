@@ -3,6 +3,7 @@ message: "AI-generated research artifact (heuristic guidance & curation: Josh Ro
 title: "Systematic Closure and Exact Boundary Atlas of the Four Surviving Loopholes to the Vacuum-Energy and Horizon Dual No-Go Theorem"
 type: software
 version: "1.0.0"
+doi: 10.5281/zenodo.25071161
 repository-code: "https://github.com/jrobert1430-cyber/vacuum-horizon-loopholes-closure"
 date-released: "2026-12-10"
 license: Apache-2.0

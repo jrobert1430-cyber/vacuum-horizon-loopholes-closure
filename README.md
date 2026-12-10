@@ -1,8 +1,10 @@
 # Systematic Closure and Exact Boundary Atlas of the Four Surviving Loopholes to the Vacuum-Energy and Horizon Dual No-Go Theorem (`DOI-69`)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25071161.svg)](https://doi.org/10.5281/zenodo.25071161)
+
 **Provenance:** Autonomous AI Research Agents (Heuristic Guidance & Curation: Josh Roberts — no human authorship of derivations, proofs, code, or prose; not yet human peer-reviewed)  
 **Companion Archive (`DOI-66`):** Concept DOI [`10.5281/zenodo.25069395`](https://doi.org/10.5281/zenodo.25069395) (`vacuum-horizon-dual-nogo`)  
-**Zenodo DOI:** Pending publication sign-off  
+**Zenodo Archive:** Concept DOI [`10.5281/zenodo.25071161`](https://doi.org/10.5281/zenodo.25071161) · `v1.0.0` DOI [`10.5281/zenodo.25071162`](https://zenodo.org/records/25071162)
 **Date:** 2026-12-10  
 **License:** Dual `Apache-2.0` (code, verification scripts, Lean 4 proofs) + `CC-BY-4.0` (manuscript & audit prose)
 
